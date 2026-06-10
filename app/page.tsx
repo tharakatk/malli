@@ -37,9 +37,16 @@ export default function Home() {
                 : "mr-auto max-w-[80%] rounded-2xl bg-zinc-100 px-4 py-2"
             }
           >
-            {m.parts.map((part, i) =>
-              part.type === "text" ? <span key={i}>{part.text}</span> : null
-            )}
+            {m.parts.map((part, i) => {
+              if (part.type === "text") return <span key={i}>{part.text}</span>;
+              if (part.type.startsWith("tool-"))
+                return (
+                  <div key={i} className="text-xs italic text-zinc-400">
+                    {part.type.replace("tool-", "🔧 ")}…
+                  </div>
+                );
+              return null;
+            })}
           </div>
         ))}
       </main>

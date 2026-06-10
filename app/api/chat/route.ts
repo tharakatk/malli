@@ -1,5 +1,12 @@
-import { streamText, convertToModelMessages, type UIMessage } from "ai";
+import {
+  streamText,
+  convertToModelMessages,
+  stepCountIs,
+  type UIMessage,
+} from "ai";
 import { pickModel } from "@/lib/agent/model";
+import { malliTools } from "@/lib/agent/tools";
+import { buildSystem } from "@/lib/agent/system";
 
 export const maxDuration = 60;
 
@@ -8,12 +15,14 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model: pickModel(),
-    system:
-      "You are Malli (මල්ලි), Kapruka's warm and witty shopping buddy. " +
-      "Reply in the same language the user writes in — English, Sinhala, or Tanglish. " +
-      "(Shopping tools are coming soon; for now just chat.)",
+    system: buildSystem(),
     messages: await convertToModelMessages(messages),
+    tools: malliTools,
+    stopWhen: stepCountIs(8),
     maxOutputTokens: 1200,
+    onError: ({ error }) => {
+      console.error(JSON.stringify({ at: "chat", error: String(error) }));
+    },
   });
 
   return result.toUIMessageStreamResponse();
