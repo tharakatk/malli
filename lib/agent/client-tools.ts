@@ -41,6 +41,29 @@ export const clientTools = {
   }),
 };
 
+export const tryOnTool = {
+  offerTryOn: tool({
+    description:
+      "Open the Virtual Try-On Studio for a wearable product (clothing, sarees, shirts, " +
+      "jewellery, watches, sunglasses, accessories). The customer can upload their photo — or use " +
+      "their saved virtual character — and see the item fitted on them before buying. " +
+      "Offer this proactively whenever you show wearables; it's a delight. " +
+      "Use the exact id/name/imageUrl from the catalog result. Requires the product to have an image.",
+    inputSchema: z.object({
+      product: z.object({
+        id: z.string(),
+        name: z.string(),
+        price: z.number().nullable(),
+        imageUrl: z.string().describe("Product image URL from the catalog result"),
+      }),
+    }),
+    outputSchema: z.object({
+      ok: z.literal(true),
+      shown: z.boolean(),
+    }),
+  }),
+};
+
 export const orderSummarySchema = z.object({
   items: z
     .array(
@@ -88,4 +111,6 @@ export const confirmationTool = {
   }),
 };
 
-export type ClientTools = typeof clientTools & typeof confirmationTool;
+export type ClientTools = typeof clientTools &
+  typeof confirmationTool &
+  typeof tryOnTool;

@@ -4,7 +4,7 @@
 // input-streaming/available → skeleton; output-available → component;
 // output-error / {ok:false} → ErrorCard with a retry chip.
 
-import { CheckCircle2, XCircle, ExternalLink, RefreshCw, Truck, PackageCheck } from "lucide-react";
+import { CheckCircle2, XCircle, ExternalLink, RefreshCw, Truck, PackageCheck, Sparkles } from "lucide-react";
 import type { MalliToolPart } from "@/types/messages";
 import type { ProductLite } from "@/lib/kapruka/types";
 import { ProductCarousel } from "@/components/commerce/ProductCarousel";
@@ -14,6 +14,7 @@ import { CategoryChips } from "@/components/commerce/CategoryChips";
 import { SkeletonCarousel, SkeletonLine } from "@/components/commerce/skeletons";
 import { formatLKR } from "@/lib/cart/store";
 import { useStrings } from "@/lib/i18n/locale-store";
+import { useTryOnStore } from "@/lib/tryon/store";
 
 function ErrorCard({
   message,
@@ -228,6 +229,20 @@ export function ToolPart({
             respondToConfirmation(part.toolCallId, confirmed)
           }
         />
+      );
+    }
+
+    case "tool-offerTryOn": {
+      if (loading) return null;
+      const { product } = part.input;
+      return (
+        <button
+          onClick={() => useTryOnStore.getState().openFor(product)}
+          className="inline-flex items-center gap-2 rounded-xl border border-violet-300 dark:border-violet-800 bg-violet-50 dark:bg-violet-950/40 px-3 py-2 text-sm"
+        >
+          <Sparkles size={14} className="text-violet-500" />
+          Try it on — {product.name.length > 32 ? product.name.slice(0, 32) + "…" : product.name}
+        </button>
       );
     }
 

@@ -10,9 +10,11 @@ import { SendHorizonal } from "lucide-react";
 import type { MalliUIMessage, MalliToolPart } from "@/types/messages";
 import { useCartStore, cartCount } from "@/lib/cart/store";
 import { useLocaleStore, useStrings } from "@/lib/i18n/locale-store";
+import { useTryOnStore } from "@/lib/tryon/store";
 import { ToolPart } from "./ToolPart";
 import { LanguageToggle } from "./LanguageToggle";
 import { CartButton, CartPanel } from "@/components/commerce/CartPanel";
+import { TryOnSheet } from "@/components/tryon/TryOnSheet";
 
 export function Chat() {
   const { messages, sendMessage, status, addToolResult } =
@@ -76,6 +78,21 @@ export function Chat() {
               ok: true,
               cartCount: cartCount(useCartStore.getState().lines),
             },
+          });
+        } else if (toolCall.toolName === "offerTryOn") {
+          const input = toolCall.input as {
+            product: {
+              id: string;
+              name: string;
+              price: number | null;
+              imageUrl: string;
+            };
+          };
+          useTryOnStore.getState().openFor(input.product);
+          addToolResult({
+            tool: "offerTryOn",
+            toolCallId: toolCall.toolCallId,
+            output: { ok: true, shown: true },
           });
         } else if (toolCall.toolName === "updateCartQuantity") {
           const input = toolCall.input as {
@@ -218,6 +235,7 @@ export function Chat() {
       </form>
 
       <CartPanel onCheckout={() => send("I'd like to check out my cart")} />
+      <TryOnSheet />
     </div>
   );
 }

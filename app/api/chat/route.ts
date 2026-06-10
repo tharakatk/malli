@@ -1,7 +1,11 @@
 import { streamText, convertToModelMessages, stepCountIs } from "ai";
 import { pickModel } from "@/lib/agent/model";
 import { malliTools } from "@/lib/agent/tools";
-import { clientTools, confirmationTool } from "@/lib/agent/client-tools";
+import {
+  clientTools,
+  confirmationTool,
+  tryOnTool,
+} from "@/lib/agent/client-tools";
 import { buildSystem, type CartSnapshotLine } from "@/lib/agent/system";
 import type { MalliUIMessage } from "@/types/messages";
 
@@ -31,7 +35,7 @@ export async function POST(req: Request) {
     model: pickModel({ lastUserText, checkoutPending }),
     system: buildSystem({ cart: Array.isArray(cart) ? cart : [] }),
     messages: await convertToModelMessages(messages),
-    tools: { ...malliTools, ...clientTools, ...confirmationTool },
+    tools: { ...malliTools, ...clientTools, ...confirmationTool, ...tryOnTool },
     stopWhen: stepCountIs(8),
     maxOutputTokens: 1200,
     onError: ({ error }) => {
