@@ -129,7 +129,24 @@ export async function POST(req: Request) {
       remaining,
     });
   } catch (e) {
-    console.error(JSON.stringify({ at: "tryon", error: String(e).slice(0, 300) }));
+    const msg = String(e);
+    console.error(JSON.stringify({ at: "tryon", error: msg.slice(0, 300) }));
+    if (/RESOURCE_EXHAUSTED|"code":429/.test(msg)) {
+      return Response.json(
+        {
+          ok: false,
+          error:
+            "Image quota exhausted on the Google API key — the free tier has no image-generation allowance. Enable billing at aistudio.google.com or retry later.",
+        },
+        { status: 429 }
+      );
+    }
+    if (/API key not valid|PERMISSION_DENIED|"code":403/.test(msg)) {
+      return Response.json(
+        { ok: false, error: "The Google API key was rejected — check GOOGLE_API_KEY." },
+        { status: 502 }
+      );
+    }
     return Response.json(
       { ok: false, error: "Try-on hit a snag — please try again." },
       { status: 502 }
