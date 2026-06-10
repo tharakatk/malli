@@ -1,6 +1,6 @@
 import type { InferUITools, UIDataTypes, UIMessage } from "ai";
 import type { malliTools } from "@/lib/agent/tools";
-import type { clientTools } from "@/lib/agent/client-tools";
+import type { clientTools, confirmationTool } from "@/lib/agent/client-tools";
 
 export const ALL_TOOL_NAMES = [
   "searchProducts",
@@ -12,9 +12,10 @@ export const ALL_TOOL_NAMES = [
   "trackOrder",
   "addToCart",
   "updateCartQuantity",
+  "requestOrderConfirmation",
 ] as const;
 
-type AllTools = typeof malliTools & typeof clientTools;
+type AllTools = typeof malliTools & typeof clientTools & typeof confirmationTool;
 
 export type MalliUIMessage = UIMessage<
   Record<string, never>,

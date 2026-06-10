@@ -41,4 +41,51 @@ export const clientTools = {
   }),
 };
 
-export type ClientTools = typeof clientTools;
+export const orderSummarySchema = z.object({
+  items: z
+    .array(
+      z.object({
+        productId: z.string(),
+        name: z.string(),
+        quantity: z.number().int().min(1),
+        price: z.number().nullable().describe("Unit price in LKR"),
+        icingText: z.string().optional().describe("Cakes only"),
+      })
+    )
+    .min(1),
+  recipient: z.object({
+    name: z.string(),
+    phone: z.string(),
+  }),
+  delivery: z.object({
+    address: z.string(),
+    city: z.string().describe("Canonical name validated via listDeliveryCities"),
+    date: z.string().describe("YYYY-MM-DD, validated via checkDelivery"),
+    locationType: z.enum(["house", "apartment", "office", "other"]).optional(),
+    instructions: z.string().optional(),
+  }),
+  sender: z.object({
+    name: z.string(),
+    anonymous: z.boolean().optional(),
+  }),
+  giftMessage: z.string().optional(),
+  deliveryFee: z.number().nullable().describe("Flat LKR rate from checkDelivery"),
+});
+
+export const confirmationTool = {
+  requestOrderConfirmation: tool({
+    description:
+      "Show the customer a final order-summary card with Confirm/Edit buttons. " +
+      "MANDATORY last step before createOrder — call it once every checkout detail is collected " +
+      "(items, recipient, address, validated city, checked date, sender, gift message). " +
+      "The result comes from the customer's actual button press: proceed to createOrder ONLY " +
+      "if confirmed=true. If confirmed=false, ask what they'd like to change. " +
+      "Use the exact same values in createOrder that you showed in this summary.",
+    inputSchema: orderSummarySchema,
+    outputSchema: z.object({
+      confirmed: z.boolean(),
+    }),
+  }),
+};
+
+export type ClientTools = typeof clientTools & typeof confirmationTool;

@@ -39,6 +39,18 @@ export function Chat() {
         }),
       }),
       sendAutomaticallyWhen: lastAssistantMessageIsCompleteWithToolCalls,
+      onFinish: ({ message }) => {
+        // A successful order empties the cart
+        const ordered = message.parts.some(
+          (p) =>
+            p.type === "tool-createOrder" &&
+            p.state === "output-available" &&
+            p.output.ok
+        );
+        if (ordered) useCartStore.getState().clear();
+      },
+      // requestOrderConfirmation is intentionally NOT handled here —
+      // it stays pending until the user presses Confirm/Edit on the card.
       onToolCall: ({ toolCall }) => {
         const store = useCartStore.getState();
         if (toolCall.toolName === "addToCart") {
@@ -164,7 +176,18 @@ export function Chat() {
               }
               if (part.type.startsWith("tool-")) {
                 return (
-                  <ToolPart key={i} part={part as MalliToolPart} send={send} />
+                  <ToolPart
+                    key={i}
+                    part={part as MalliToolPart}
+                    send={send}
+                    respondToConfirmation={(toolCallId, confirmed) =>
+                      addToolResult({
+                        tool: "requestOrderConfirmation",
+                        toolCallId,
+                        output: { confirmed },
+                      })
+                    }
+                  />
                 );
               }
               return null;

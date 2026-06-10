@@ -8,6 +8,7 @@ import { CheckCircle2, XCircle, ExternalLink, RefreshCw, Truck, PackageCheck } f
 import type { MalliToolPart } from "@/types/messages";
 import type { ProductLite } from "@/lib/kapruka/types";
 import { ProductCarousel } from "@/components/commerce/ProductCarousel";
+import { CheckoutSummary } from "@/components/commerce/CheckoutSummary";
 import { ProductDetail } from "@/components/commerce/ProductDetail";
 import { CategoryChips } from "@/components/commerce/CategoryChips";
 import { SkeletonCarousel, SkeletonLine } from "@/components/commerce/skeletons";
@@ -37,9 +38,11 @@ function ErrorCard({
 export function ToolPart({
   part,
   send,
+  respondToConfirmation,
 }: {
   part: MalliToolPart;
   send: (text: string) => void;
+  respondToConfirmation: (toolCallId: string, confirmed: boolean) => void;
 }) {
   const loading =
     part.state === "input-streaming" || part.state === "input-available";
@@ -207,6 +210,21 @@ export function ToolPart({
             ))}
           </ol>
         </div>
+      );
+    }
+
+    case "tool-requestOrderConfirmation": {
+      if (part.state === "input-streaming") return <SkeletonLine caption="Preparing your summary…" />;
+      const resolved = part.state === "output-available";
+      return (
+        <CheckoutSummary
+          summary={part.input}
+          resolved={resolved}
+          confirmed={resolved ? part.output.confirmed : undefined}
+          onRespond={(confirmed) =>
+            respondToConfirmation(part.toolCallId, confirmed)
+          }
+        />
       );
     }
 
