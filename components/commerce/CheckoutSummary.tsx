@@ -7,6 +7,7 @@
 import { z } from "zod";
 import { CheckCircle2, PencilLine, Gift, MapPin, Phone, CalendarDays } from "lucide-react";
 import { formatLKR } from "@/lib/cart/store";
+import { useStrings } from "@/lib/i18n/locale-store";
 import type { orderSummarySchema } from "@/lib/agent/client-tools";
 
 type OrderSummary = z.infer<typeof orderSummarySchema>;
@@ -22,6 +23,7 @@ export function CheckoutSummary({
   confirmed?: boolean;
   onRespond: (confirmed: boolean) => void;
 }) {
+  const str = useStrings();
   const itemsTotal = summary.items.reduce(
     (sum, i) => sum + (i.price ?? 0) * i.quantity,
     0
@@ -87,11 +89,11 @@ export function CheckoutSummary({
         >
           {confirmed ? (
             <>
-              <CheckCircle2 size={15} /> Confirmed
+              <CheckCircle2 size={15} /> {str.confirmed}
             </>
           ) : (
             <>
-              <PencilLine size={15} /> Changes requested
+              <PencilLine size={15} /> {str.changesRequested}
             </>
           )}
         </p>
@@ -101,13 +103,13 @@ export function CheckoutSummary({
             onClick={() => onRespond(true)}
             className="flex-1 rounded-xl bg-emerald-600 text-white font-medium py-2.5 text-sm transition-transform active:scale-95"
           >
-            Confirm order ✓
+            {str.confirmBtn}
           </button>
           <button
             onClick={() => onRespond(false)}
             className="rounded-xl border border-zinc-300 dark:border-zinc-700 px-4 text-sm"
           >
-            Edit
+            {str.editBtn}
           </button>
         </div>
       )}

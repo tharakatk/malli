@@ -9,15 +9,10 @@ import {
 import { SendHorizonal } from "lucide-react";
 import type { MalliUIMessage, MalliToolPart } from "@/types/messages";
 import { useCartStore, cartCount } from "@/lib/cart/store";
+import { useLocaleStore, useStrings } from "@/lib/i18n/locale-store";
 import { ToolPart } from "./ToolPart";
+import { LanguageToggle } from "./LanguageToggle";
 import { CartButton, CartPanel } from "@/components/commerce/CartPanel";
-
-const STARTERS = [
-  "Birthday gift for my mother under Rs. 5,000 🎁",
-  "අවුරුදු තෑගි මොනවද තියෙන්නේ?",
-  "Machan, chocolates ewanna puluwanda Kandy walata?",
-  "Track my order 📦",
-];
 
 export function Chat() {
   const { messages, sendMessage, status, addToolResult } =
@@ -103,6 +98,8 @@ export function Chat() {
   const [input, setInput] = useState("");
   const bottomRef = useRef<HTMLDivElement>(null);
   const busy = status === "submitted" || status === "streaming";
+  const str = useStrings();
+  const followMessage = useLocaleStore((s) => s.followMessage);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -110,6 +107,7 @@ export function Chat() {
 
   function send(text: string) {
     if (!text.trim()) return;
+    followMessage(text); // UI chrome follows the user's language
     sendMessage({ text });
   }
 
@@ -125,11 +123,12 @@ export function Chat() {
       <header className="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
         <div>
           <h1 className="font-semibold">Malli මල්ලි</h1>
-          <p className="text-xs text-zinc-500">
-            Mokadda hoyanne? Let&apos;s find it.
-          </p>
+          <p className="text-xs text-zinc-500">{str.tagline}</p>
         </div>
-        <CartButton />
+        <div className="flex items-center gap-2">
+          <LanguageToggle />
+          <CartButton />
+        </div>
       </header>
 
       <main className="flex-1 overflow-y-auto px-4 py-6 space-y-4">
@@ -137,14 +136,11 @@ export function Chat() {
           <div className="mt-16 text-center space-y-6">
             <div className="space-y-1">
               <p className="text-3xl">🛍️</p>
-              <h2 className="text-xl font-semibold">Ayubowan! I&apos;m Malli</h2>
-              <p className="text-sm text-zinc-500">
-                Your shopping buddy for all of Kapruka — in English, සිංහල, or
-                Tanglish.
-              </p>
+              <h2 className="text-xl font-semibold">{str.heroTitle}</h2>
+              <p className="text-sm text-zinc-500">{str.heroSub}</p>
             </div>
             <div className="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
-              {STARTERS.map((s) => (
+              {str.starters.map((s) => (
                 <button
                   key={s}
                   onClick={() => send(s)}
@@ -166,8 +162,8 @@ export function Chat() {
                     key={i}
                     className={
                       m.role === "user"
-                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 py-2 whitespace-pre-wrap"
-                        : "mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap"
+                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 py-2 whitespace-pre-wrap leading-relaxed"
+                        : "mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap leading-relaxed"
                     }
                   >
                     {part.text}
@@ -196,9 +192,7 @@ export function Chat() {
         ))}
 
         {status === "submitted" && (
-          <p className="text-sm text-zinc-400 animate-pulse">
-            Malli is thinking…
-          </p>
+          <p className="text-sm text-zinc-400 animate-pulse">{str.thinking}</p>
         )}
         <div ref={bottomRef} />
       </main>
@@ -210,7 +204,7 @@ export function Chat() {
         <input
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          placeholder="මොකද්ද ඕනේ? What are you looking for?"
+          placeholder={str.placeholder}
           className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-zinc-500"
         />
         <button

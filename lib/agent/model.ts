@@ -1,4 +1,5 @@
 import { createAnthropic, type AnthropicProvider } from "@ai-sdk/anthropic";
+import { detectLocale } from "@/lib/i18n/detect";
 
 export const HAIKU = "claude-haiku-4-5-20251001";
 export const SONNET = "claude-sonnet-4-6";
@@ -44,7 +45,25 @@ function getProvider(): AnthropicProvider {
   );
 }
 
-// Phase 4 will add routing: Sonnet for Sinhala/Tanglish turns and checkout turns.
-export function pickModel() {
-  return getProvider()(HAIKU);
+const CHECKOUT_INTENT =
+  /\b(check\s?out|confirm|place (the |my )?order|order (it|now|eka)|deliver to|recipient|gift message)\b/i;
+
+/**
+ * Deterministic model routing — no extra LLM call:
+ * - Sinhala script or Tanglish turns → Sonnet (conversational Sinhala quality
+ *   is the rubric's biggest bonus; worth the per-turn cost)
+ * - Checkout-intent turns → Sonnet (data collection must be precise)
+ * - Everything else → Haiku (fast + cheap)
+ */
+export function pickModel({
+  lastUserText = "",
+  checkoutPending = false,
+}: {
+  lastUserText?: string;
+  checkoutPending?: boolean;
+} = {}) {
+  const locale = detectLocale(lastUserText);
+  const useSonnet =
+    locale !== "en" || checkoutPending || CHECKOUT_INTENT.test(lastUserText);
+  return getProvider()(useSonnet ? SONNET : HAIKU);
 }

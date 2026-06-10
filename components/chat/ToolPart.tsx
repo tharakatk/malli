@@ -13,6 +13,7 @@ import { ProductDetail } from "@/components/commerce/ProductDetail";
 import { CategoryChips } from "@/components/commerce/CategoryChips";
 import { SkeletonCarousel, SkeletonLine } from "@/components/commerce/skeletons";
 import { formatLKR } from "@/lib/cart/store";
+import { useStrings } from "@/lib/i18n/locale-store";
 
 function ErrorCard({
   message,
@@ -21,6 +22,7 @@ function ErrorCard({
   message: string;
   onRetry: () => void;
 }) {
+  const str = useStrings();
   return (
     <div className="rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/40 px-3 py-2 max-w-sm flex items-center gap-2 text-sm">
       <XCircle size={15} className="text-amber-600 shrink-0" />
@@ -29,7 +31,7 @@ function ErrorCard({
         onClick={onRetry}
         className="inline-flex items-center gap-1 text-xs font-medium rounded-lg border border-amber-400 px-2 py-1"
       >
-        <RefreshCw size={11} /> Retry
+        <RefreshCw size={11} /> {str.retry}
       </button>
     </div>
   );
@@ -44,13 +46,14 @@ export function ToolPart({
   send: (text: string) => void;
   respondToConfirmation: (toolCallId: string, confirmed: boolean) => void;
 }) {
+  const str = useStrings();
   const loading =
     part.state === "input-streaming" || part.state === "input-available";
 
   if (part.state === "output-error") {
     return (
       <ErrorCard
-        message="Kade ටිකක් busy — that didn't work."
+        message={str.errBusy}
         onRetry={() => send("Try that again, please")}
       />
     );
@@ -58,7 +61,7 @@ export function ToolPart({
 
   switch (part.type) {
     case "tool-searchProducts": {
-      if (loading) return <SkeletonCarousel caption="Malli hoyanawa…" />;
+      if (loading) return <SkeletonCarousel caption={str.searching} />;
       const out = part.output;
       if (!out.ok)
         return (
@@ -74,7 +77,7 @@ export function ToolPart({
     }
 
     case "tool-getProduct": {
-      if (loading) return <SkeletonLine caption="Getting the details…" />;
+      if (loading) return <SkeletonLine caption={str.gettingDetails} />;
       const out = part.output;
       if (!out.ok)
         return (
@@ -84,7 +87,7 @@ export function ToolPart({
     }
 
     case "tool-listCategories": {
-      if (loading) return <SkeletonLine caption="Opening the catalog…" />;
+      if (loading) return <SkeletonLine caption={str.searching} />;
       const out = part.output;
       if (!out.ok) return null;
       return (
@@ -96,7 +99,7 @@ export function ToolPart({
     }
 
     case "tool-listDeliveryCities": {
-      if (loading) return <SkeletonLine caption="Checking delivery areas…" />;
+      if (loading) return <SkeletonLine caption={str.checkingDelivery} />;
       const out = part.output;
       if (!out.ok || out.cities.length === 0) return null;
       return (
@@ -115,7 +118,7 @@ export function ToolPart({
     }
 
     case "tool-checkDelivery": {
-      if (loading) return <SkeletonLine caption="Checking delivery…" />;
+      if (loading) return <SkeletonLine caption={str.checkingDelivery} />;
       const out = part.output;
       if (!out.ok)
         return (
@@ -155,7 +158,7 @@ export function ToolPart({
     }
 
     case "tool-createOrder": {
-      if (loading) return <SkeletonLine caption="Placing your order…" />;
+      if (loading) return <SkeletonLine caption={str.placingOrder} />;
       const out = part.output;
       if (!out.ok)
         return (
@@ -165,8 +168,8 @@ export function ToolPart({
       return (
         <div className="rounded-2xl border border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/40 p-4 max-w-sm space-y-2">
           <p className="font-semibold flex items-center gap-1.5">
-            <CheckCircle2 size={16} className="text-emerald-600" /> Order ready
-            — {o.orderRef}
+            <CheckCircle2 size={16} className="text-emerald-600" />{" "}
+            {str.orderReady} — {o.orderRef}
           </p>
           {o.grandTotal !== null && (
             <p className="text-sm text-zinc-600 dark:text-zinc-400">
@@ -180,15 +183,15 @@ export function ToolPart({
             rel="noopener noreferrer"
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-600 text-white font-medium py-2.5 text-sm"
           >
-            Pay on Kapruka <ExternalLink size={14} />
+            {str.payBtn} <ExternalLink size={14} />
           </a>
-          <p className="text-xs text-zinc-500">Price locked for 60 minutes.</p>
+          <p className="text-xs text-zinc-500">{str.priceLock}</p>
         </div>
       );
     }
 
     case "tool-trackOrder": {
-      if (loading) return <SkeletonLine caption="Tracking your order…" />;
+      if (loading) return <SkeletonLine caption={str.trackingOrder} />;
       const out = part.output;
       if (!out.ok)
         return (
@@ -214,7 +217,7 @@ export function ToolPart({
     }
 
     case "tool-requestOrderConfirmation": {
-      if (part.state === "input-streaming") return <SkeletonLine caption="Preparing your summary…" />;
+      if (part.state === "input-streaming") return <SkeletonLine caption={str.preparingSummary} />;
       const resolved = part.state === "output-available";
       return (
         <CheckoutSummary
@@ -233,7 +236,7 @@ export function ToolPart({
       if (loading) return null;
       return (
         <p className="text-xs text-zinc-400 flex items-center gap-1">
-          <CheckCircle2 size={12} className="text-emerald-500" /> Cart updated
+          <CheckCircle2 size={12} className="text-emerald-500" /> {str.cartUpdated}
         </p>
       );
     }
