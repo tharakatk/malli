@@ -9,6 +9,7 @@ import type {
 export const ALL_TOOL_NAMES = [
   "searchProducts",
   "getProduct",
+  "compareProducts",
   "listCategories",
   "listDeliveryCities",
   "checkDelivery",

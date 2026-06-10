@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { motion } from "motion/react";
 import { useChat } from "@ai-sdk/react";
 import {
   DefaultChatTransport,
@@ -15,6 +16,20 @@ import { ToolPart } from "./ToolPart";
 import { LanguageToggle } from "./LanguageToggle";
 import { CartButton, CartPanel } from "@/components/commerce/CartPanel";
 import { TryOnSheet } from "@/components/tryon/TryOnSheet";
+import { upcomingOccasion } from "@/lib/occasions";
+
+function heroGreeting(str: ReturnType<typeof useStrings>): string {
+  const hour = Number(
+    new Date().toLocaleString("en-US", {
+      hour: "numeric",
+      hour12: false,
+      timeZone: "Asia/Colombo",
+    })
+  );
+  if (hour < 12) return str.greetingMorning;
+  if (hour < 18) return str.greetingAfternoon;
+  return str.greetingEvening;
+}
 
 export function Chat() {
   const { messages, sendMessage, status, addToolResult } =
@@ -114,12 +129,26 @@ export function Chat() {
 
   const [input, setInput] = useState("");
   const bottomRef = useRef<HTMLDivElement>(null);
+  const mainRef = useRef<HTMLElement>(null);
+  const stickToBottom = useRef(true);
   const busy = status === "submitted" || status === "streaming";
   const str = useStrings();
+  const locale = useLocaleStore((s) => s.locale);
   const followMessage = useLocaleStore((s) => s.followMessage);
+  const occasion = upcomingOccasion(new Date());
+
+  // Auto-scroll only while the user is near the bottom — scrolling up to
+  // re-read pauses it; scrolling back down resumes it.
+  const onScroll = useCallback(() => {
+    const el = mainRef.current;
+    if (!el) return;
+    stickToBottom.current =
+      el.scrollHeight - el.scrollTop - el.clientHeight < 120;
+  }, []);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    if (stickToBottom.current)
+      bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
   function send(text: string) {
@@ -148,30 +177,75 @@ export function Chat() {
         </div>
       </header>
 
-      <main className="flex-1 overflow-y-auto px-4 py-6 space-y-4">
+      <main
+        ref={mainRef}
+        onScroll={onScroll}
+        className="flex-1 overflow-y-auto px-4 py-6 space-y-4"
+      >
         {messages.length === 0 && (
-          <div className="mt-16 text-center space-y-6">
-            <div className="space-y-1">
-              <p className="text-3xl">🛍️</p>
-              <h2 className="text-xl font-semibold">{str.heroTitle}</h2>
-              <p className="text-sm text-zinc-500">{str.heroSub}</p>
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4 }}
+            className="mt-14 text-center space-y-6"
+          >
+            <div className="space-y-2">
+              <motion.p
+                className="text-4xl"
+                animate={{ y: [0, -6, 0] }}
+                transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
+              >
+                🛍️
+              </motion.p>
+              <h2 className="text-2xl font-semibold">{str.heroTitle}</h2>
+              <p className="text-sm text-zinc-500">{heroGreeting(str)}</p>
+              <p className="text-sm text-zinc-400">{str.heroSub}</p>
             </div>
+            {occasion && (
+              <button
+                onClick={() =>
+                  send(
+                    locale === "si"
+                      ? `${occasion.name.si}ට තෑගි මොනවද තියෙන්නේ?`
+                      : locale === "ta"
+                        ? `${occasion.name.ta} ekata gift ideas mokadda?`
+                        : `Gift ideas for ${occasion.name.en}?`
+                  )
+                }
+                className="inline-flex items-center gap-2 rounded-full border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/40 px-4 py-2 text-sm text-amber-800 dark:text-amber-300"
+              >
+                {occasion.emoji} {str.occasionPrefix}{" "}
+                <strong>{occasion.name[locale]}</strong> ·{" "}
+                {occasion.daysAway === 0
+                  ? "today!"
+                  : `${occasion.daysAway}d`}
+              </button>
+            )}
             <div className="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
-              {str.starters.map((s) => (
-                <button
+              {str.starters.map((s, i) => (
+                <motion.button
                   key={s}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.15 + i * 0.07 }}
                   onClick={() => send(s)}
                   className="text-sm rounded-full border border-zinc-300 dark:border-zinc-700 px-4 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
                 >
                   {s}
-                </button>
+                </motion.button>
               ))}
             </div>
-          </div>
+          </motion.div>
         )}
 
         {messages.map((m) => (
-          <div key={m.id} className="space-y-2">
+          <motion.div
+            key={m.id}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25 }}
+            className="space-y-2"
+          >
             {m.parts.map((part, i) => {
               if (part.type === "text") {
                 return part.text ? (
@@ -205,7 +279,7 @@ export function Chat() {
               }
               return null;
             })}
-          </div>
+          </motion.div>
         ))}
 
         {status === "submitted" && (
@@ -216,7 +290,7 @@ export function Chat() {
 
       <form
         onSubmit={submit}
-        className="p-4 border-t border-zinc-200 dark:border-zinc-800 flex gap-2"
+        className="p-4 pb-[max(1rem,env(safe-area-inset-bottom))] border-t border-zinc-200 dark:border-zinc-800 flex gap-2"
       >
         <input
           value={input}

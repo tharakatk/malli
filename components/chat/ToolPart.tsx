@@ -11,6 +11,7 @@ import { ProductCarousel } from "@/components/commerce/ProductCarousel";
 import { CheckoutSummary } from "@/components/commerce/CheckoutSummary";
 import { ProductDetail } from "@/components/commerce/ProductDetail";
 import { CategoryChips } from "@/components/commerce/CategoryChips";
+import { ComparisonTable } from "@/components/commerce/ComparisonTable";
 import { SkeletonCarousel, SkeletonLine } from "@/components/commerce/skeletons";
 import { formatLKR } from "@/lib/cart/store";
 import { useStrings } from "@/lib/i18n/locale-store";
@@ -85,6 +86,16 @@ export function ToolPart({
           <ErrorCard message={friendly(out.reason)} onRetry={() => send("Try fetching that product again")} />
         );
       return <ProductDetail product={out.product} />;
+    }
+
+    case "tool-compareProducts": {
+      if (loading) return <SkeletonCarousel caption={str.gettingDetails} />;
+      const out = part.output;
+      if (!out.ok)
+        return (
+          <ErrorCard message={friendly(out.reason)} onRetry={() => send("Try that comparison again")} />
+        );
+      return <ComparisonTable products={out.products} />;
     }
 
     case "tool-listCategories": {

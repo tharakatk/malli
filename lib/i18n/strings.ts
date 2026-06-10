@@ -10,6 +10,10 @@ interface Strings {
   tagline: string;
   heroTitle: string;
   heroSub: string;
+  greetingMorning: string;
+  greetingAfternoon: string;
+  greetingEvening: string;
+  occasionPrefix: string;
   placeholder: string;
   starters: string[];
   thinking: string;
@@ -42,6 +46,10 @@ export const STRINGS: Record<Locale, Strings> = {
     heroTitle: "Ayubowan! I'm Malli",
     heroSub:
       "Your shopping buddy for all of Kapruka — in English, සිංහල, or Tanglish.",
+    greetingMorning: "Suba dawasak! Morning shopping? ☀️",
+    greetingAfternoon: "Good afternoon! What shall we find today?",
+    greetingEvening: "Late-night shopping ද? I'm here 🌙",
+    occasionPrefix: "Coming up:",
     placeholder: "What are you looking for?",
     starters: [
       "Birthday gift for my mother under Rs. 5,000 🎁",
@@ -76,6 +84,10 @@ export const STRINGS: Record<Locale, Strings> = {
     tagline: "මොකද්ද හොයන්නේ? අපි හොයමු.",
     heroTitle: "ආයුබෝවන්! මම මල්ලි",
     heroSub: "කප්රුකා එකේ ඕනම දෙයක් ගන්න මං උදව් කරන්නම් — සිංහලෙන්ම කතා කරන්න.",
+    greetingMorning: "සුබ දවසක්! උදේම shopping ද? ☀️",
+    greetingAfternoon: "සුබ සන්ධ්‍යාවක්! අද මොනවද හොයන්නේ?",
+    greetingEvening: "රෑ වෙලා shopping ද? මම ඉන්නවා 🌙",
+    occasionPrefix: "ළඟ එන:",
     placeholder: "මොකද්ද ඕනේ?",
     starters: [
       "අම්මට උපන්දින තෑග්ගක් — රු. 5,000ට අඩුවෙන් 🎁",
@@ -110,6 +122,10 @@ export const STRINGS: Record<Locale, Strings> = {
     tagline: "Mokadda hoyanne? Api hoyamu!",
     heroTitle: "Ayubowan! Mama Malli",
     heroSub: "Kapruka eke ona deyak ganna mama help karannam — Tanglish walinma katha karanna.",
+    greetingMorning: "Suba dawasak! Ude ma shopping da? ☀️",
+    greetingAfternoon: "Good afternoon machan! Ada mokadda hoyanne?",
+    greetingEvening: "Raa wela shopping da? Mama innawa 🌙",
+    occasionPrefix: "Langa enne:",
     placeholder: "Mokadda one?",
     starters: [
       "Ammata birthday gift ekak — Rs. 5,000ta adu 🎁",

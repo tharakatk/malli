@@ -1,6 +1,7 @@
 "use client";
 
 import { X, Minus, Plus, ShoppingBag } from "lucide-react";
+import { motion } from "motion/react";
 import {
   useCartStore,
   cartTotal,
@@ -21,9 +22,15 @@ export function CartButton() {
     >
       <ShoppingBag size={18} />
       {count > 0 && (
-        <span className="absolute -top-1.5 -right-1.5 min-w-5 h-5 rounded-full bg-emerald-600 text-white text-[11px] font-semibold flex items-center justify-center px-1">
+        <motion.span
+          key={count}
+          initial={{ scale: 0.4 }}
+          animate={{ scale: 1 }}
+          transition={{ type: "spring", stiffness: 500, damping: 18 }}
+          className="absolute -top-1.5 -right-1.5 min-w-5 h-5 rounded-full bg-emerald-600 text-white text-[11px] font-semibold flex items-center justify-center px-1"
+        >
           {count}
-        </span>
+        </motion.span>
       )}
     </button>
   );

@@ -14,9 +14,23 @@ const notoSinhala = Noto_Sans_Sinhala({
 });
 
 export const metadata: Metadata = {
-  title: "Malli — your Kapruka shopping buddy",
+  title: "Malli මල්ලි — your Kapruka shopping buddy",
   description:
-    "Chat with Malli in English, Sinhala, or Tanglish and shop Sri Lanka's largest online store — gifts, delivery anywhere in Sri Lanka, all the way to checkout.",
+    "Chat with Malli in English, Sinhala, or Tanglish and shop Sri Lanka's largest online store — gifts, virtual try-on, delivery anywhere in Sri Lanka, all the way to checkout.",
+  openGraph: {
+    title: "Malli මල්ලි — your Kapruka shopping buddy",
+    description:
+      "An AI shopping agent for Kapruka.com. Talk in English, සිංහල, or Tanglish; try clothes on virtually; checkout end-to-end.",
+    type: "website",
+    locale: "en_LK",
+  },
+};
+
+export const viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#faf8f4" },
+    { media: "(prefers-color-scheme: dark)", color: "#121110" },
+  ],
 };
 
 export default function RootLayout({

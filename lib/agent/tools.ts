@@ -101,6 +101,37 @@ export const malliTools = {
     },
   }),
 
+  compareProducts: tool({
+    description:
+      "Compare 2-4 products side by side. Renders as a comparison table — useful when the " +
+      "customer is torn between options ('which one should I get?'). Pass exact product ids " +
+      "from earlier results. Add one short opinionated verdict after; don't repeat the table in prose.",
+    inputSchema: z.object({
+      productIds: z.array(z.string().min(3)).min(2).max(4),
+    }),
+    execute: async ({ productIds }) => {
+      try {
+        const texts = await Promise.all(
+          productIds.map((id) =>
+            callKaprukaTool("kapruka_get_product", { product_id: id })
+          )
+        );
+        const products = texts
+          .map(parseProduct)
+          .filter((p): p is NonNullable<typeof p> => p !== null);
+        if (products.length < 2)
+          return {
+            ok: false as const,
+            reason: "not_found" as const,
+            message: "Couldn't fetch enough of those products to compare.",
+          };
+        return { ok: true as const, products };
+      } catch (e) {
+        return failure(e);
+      }
+    },
+  }),
+
   listCategories: tool({
     description:
       "Browse Kapruka's category tree. Call when the user is vague about what they want " +

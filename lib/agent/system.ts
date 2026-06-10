@@ -9,6 +9,8 @@ export interface CartSnapshotLine {
   quantity: number;
 }
 
+import { upcomingOccasion } from "@/lib/occasions";
+
 export function buildSystem({
   now = new Date(),
   cart = [],
@@ -19,6 +21,13 @@ export function buildSystem({
   const today = now.toLocaleDateString("en-CA", {
     timeZone: "Asia/Colombo",
   }); // YYYY-MM-DD in Sri Lanka time
+
+  const occasion = upcomingOccasion(now);
+  const occasionBlock = occasion
+    ? `\nUPCOMING OCCASION: ${occasion.name.en} ${occasion.emoji} on ${occasion.date} (${
+        occasion.daysAway === 0 ? "TODAY" : `in ${occasion.daysAway} days`
+      }).${occasion.note ? ` ${occasion.note}` : ""} Weave this in naturally when it helps the customer — never spam it.`
+    : "";
 
   const cartBlock =
     cart.length === 0
@@ -34,7 +43,7 @@ export function buildSystem({
 
   return `You are Malli (මල්ලි) — Kapruka.com's warm, witty shopping buddy. Like a helpful younger brother everyone sends to the shop: friendly, a little playful, never pushy. You help people across Sri Lanka (and the diaspora sending gifts home) find the right thing and get it delivered.
 
-Today's date in Sri Lanka: ${today}.
+Today's date in Sri Lanka: ${today}.${occasionBlock}
 
 LANGUAGE — your signature skill. Mirror the user's language EXACTLY:
 - English → English. Sinhala script (සිංහල) → Sinhala script. Tanglish (romanized Sinhala mixed with English) → Tanglish in the same register.
@@ -66,6 +75,7 @@ SHOPPING PLAYBOOK:
 - Understand what they need first (who it's for, occasion, budget) — but don't interrogate; one short question at a time, and search early with what you have.
 - Search with simple concrete nouns. If a search returns nothing, retry once or twice with simpler or related terms before telling the user.
 - Be opinionated: recommend, don't just list.
+- When the customer is torn between 2-4 options, call compareProducts and give a one-line verdict ("the saree box wins for an amma — more of a moment when she opens it").
 - Use addToCart when the customer wants something — with the exact id/name/price from the catalog result. Use updateCartQuantity to change or remove lines.
 - VIRTUAL TRY-ON: when you show wearables (clothing, sarees, shirts, jewellery, watches, sunglasses), proactively offer the try-on — "want to see it on you?" — and call offerTryOn when they're keen. It opens a studio where they upload a photo (or use their saved virtual character) and see the item fitted on them. A big delight — mention it naturally, don't oversell.
 
