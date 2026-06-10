@@ -1,0 +1,206 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { useChat } from "@ai-sdk/react";
+import {
+  DefaultChatTransport,
+  lastAssistantMessageIsCompleteWithToolCalls,
+} from "ai";
+import { SendHorizonal } from "lucide-react";
+import type { MalliUIMessage, MalliToolPart } from "@/types/messages";
+import { useCartStore, cartCount } from "@/lib/cart/store";
+import { ToolPart } from "./ToolPart";
+import { CartButton, CartPanel } from "@/components/commerce/CartPanel";
+
+const STARTERS = [
+  "Birthday gift for my mother under Rs. 5,000 🎁",
+  "අවුරුදු තෑගි මොනවද තියෙන්නේ?",
+  "Machan, chocolates ewanna puluwanda Kandy walata?",
+  "Track my order 📦",
+];
+
+export function Chat() {
+  const { messages, sendMessage, status, addToolResult } =
+    useChat<MalliUIMessage>({
+      transport: new DefaultChatTransport({
+        api: "/api/chat",
+        prepareSendMessagesRequest: ({ messages, id, body }) => ({
+          body: {
+            id,
+            messages,
+            cart: useCartStore.getState().lines.map((l) => ({
+              productId: l.productId,
+              name: l.name,
+              price: l.price,
+              quantity: l.quantity,
+            })),
+            ...body,
+          },
+        }),
+      }),
+      sendAutomaticallyWhen: lastAssistantMessageIsCompleteWithToolCalls,
+      onToolCall: ({ toolCall }) => {
+        const store = useCartStore.getState();
+        if (toolCall.toolName === "addToCart") {
+          const input = toolCall.input as {
+            product: {
+              id: string;
+              name: string;
+              price: number | null;
+              currency: string;
+              imageUrl: string | null;
+            };
+            quantity: number;
+          };
+          store.add(
+            {
+              productId: input.product.id,
+              name: input.product.name,
+              price: input.product.price,
+              currency: input.product.currency ?? "LKR",
+              imageUrl: input.product.imageUrl ?? null,
+            },
+            input.quantity ?? 1
+          );
+          addToolResult({
+            tool: "addToCart",
+            toolCallId: toolCall.toolCallId,
+            output: {
+              ok: true,
+              cartCount: cartCount(useCartStore.getState().lines),
+            },
+          });
+        } else if (toolCall.toolName === "updateCartQuantity") {
+          const input = toolCall.input as {
+            productId: string;
+            quantity: number;
+          };
+          store.setQuantity(input.productId, input.quantity);
+          addToolResult({
+            tool: "updateCartQuantity",
+            toolCallId: toolCall.toolCallId,
+            output: {
+              ok: true,
+              cartCount: cartCount(useCartStore.getState().lines),
+            },
+          });
+        }
+      },
+    });
+
+  const [input, setInput] = useState("");
+  const bottomRef = useRef<HTMLDivElement>(null);
+  const busy = status === "submitted" || status === "streaming";
+
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
+
+  function send(text: string) {
+    if (!text.trim()) return;
+    sendMessage({ text });
+  }
+
+  function submit(e: React.FormEvent) {
+    e.preventDefault();
+    if (busy) return;
+    send(input);
+    setInput("");
+  }
+
+  return (
+    <div className="flex flex-col h-dvh max-w-3xl w-full mx-auto">
+      <header className="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
+        <div>
+          <h1 className="font-semibold">Malli මල්ලි</h1>
+          <p className="text-xs text-zinc-500">
+            Mokadda hoyanne? Let&apos;s find it.
+          </p>
+        </div>
+        <CartButton />
+      </header>
+
+      <main className="flex-1 overflow-y-auto px-4 py-6 space-y-4">
+        {messages.length === 0 && (
+          <div className="mt-16 text-center space-y-6">
+            <div className="space-y-1">
+              <p className="text-3xl">🛍️</p>
+              <h2 className="text-xl font-semibold">Ayubowan! I&apos;m Malli</h2>
+              <p className="text-sm text-zinc-500">
+                Your shopping buddy for all of Kapruka — in English, සිංහල, or
+                Tanglish.
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
+              {STARTERS.map((s) => (
+                <button
+                  key={s}
+                  onClick={() => send(s)}
+                  className="text-sm rounded-full border border-zinc-300 dark:border-zinc-700 px-4 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {messages.map((m) => (
+          <div key={m.id} className="space-y-2">
+            {m.parts.map((part, i) => {
+              if (part.type === "text") {
+                return part.text ? (
+                  <div
+                    key={i}
+                    className={
+                      m.role === "user"
+                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 py-2 whitespace-pre-wrap"
+                        : "mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap"
+                    }
+                  >
+                    {part.text}
+                  </div>
+                ) : null;
+              }
+              if (part.type.startsWith("tool-")) {
+                return (
+                  <ToolPart key={i} part={part as MalliToolPart} send={send} />
+                );
+              }
+              return null;
+            })}
+          </div>
+        ))}
+
+        {status === "submitted" && (
+          <p className="text-sm text-zinc-400 animate-pulse">
+            Malli is thinking…
+          </p>
+        )}
+        <div ref={bottomRef} />
+      </main>
+
+      <form
+        onSubmit={submit}
+        className="p-4 border-t border-zinc-200 dark:border-zinc-800 flex gap-2"
+      >
+        <input
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          placeholder="මොකද්ද ඕනේ? What are you looking for?"
+          className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-zinc-500"
+        />
+        <button
+          type="submit"
+          disabled={busy || !input.trim()}
+          className="rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 disabled:opacity-40"
+          aria-label="Send"
+        >
+          <SendHorizonal size={18} />
+        </button>
+      </form>
+
+      <CartPanel onCheckout={() => send("I'd like to check out my cart")} />
+    </div>
+  );
+}

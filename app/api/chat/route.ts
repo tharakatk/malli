@@ -1,23 +1,24 @@
-import {
-  streamText,
-  convertToModelMessages,
-  stepCountIs,
-  type UIMessage,
-} from "ai";
+import { streamText, convertToModelMessages, stepCountIs } from "ai";
 import { pickModel } from "@/lib/agent/model";
 import { malliTools } from "@/lib/agent/tools";
-import { buildSystem } from "@/lib/agent/system";
+import { clientTools } from "@/lib/agent/client-tools";
+import { buildSystem, type CartSnapshotLine } from "@/lib/agent/system";
+import type { MalliUIMessage } from "@/types/messages";
 
 export const maxDuration = 60;
 
 export async function POST(req: Request) {
-  const { messages }: { messages: UIMessage[] } = await req.json();
+  const {
+    messages,
+    cart,
+  }: { messages: MalliUIMessage[]; cart?: CartSnapshotLine[] } =
+    await req.json();
 
   const result = streamText({
     model: pickModel(),
-    system: buildSystem(),
+    system: buildSystem({ cart: Array.isArray(cart) ? cart : [] }),
     messages: await convertToModelMessages(messages),
-    tools: malliTools,
+    tools: { ...malliTools, ...clientTools },
     stopWhen: stepCountIs(8),
     maxOutputTokens: 1200,
     onError: ({ error }) => {
