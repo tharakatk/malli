@@ -1,0 +1,2256 @@
+﻿{
+  "probedAt": "2026-06-10T06:23:19.343Z",
+  "samples": {
+    "categories": {
+      "params": {
+        "depth": 2
+      },
+      "isError": false,
+      "parsed": {
+        "categories": [
+          {
+            "name": "Automobile",
+            "url": "https://www.kapruka.com/online/automobile",
+            "children": [
+              {
+                "name": "Audio And Video Accessories",
+                "url": "https://www.kapruka.com/online/automobile/price/audio_and_video_accessories"
+              },
+              {
+                "name": "Auto Care",
+                "url": "https://www.kapruka.com/online/automobile/price/auto_care"
+              },
+              {
+                "name": "Automobile Electronics",
+                "url": "https://www.kapruka.com/online/automobile/price/automobile_electronics"
+              },
+              {
+                "name": "Automobile Gift Pack",
+                "url": "https://www.kapruka.com/online/automobile/price/automobile_gift_pack"
+              },
+              {
+                "name": "Batteries",
+                "url": "https://www.kapruka.com/online/automobile/price/batteries"
+              },
+              {
+                "name": "Bike Jackets",
+                "url": "https://www.kapruka.com/online/automobile/price/bike_jackets"
+              },
+              {
+                "name": "Engine Oils And Lubricants",
+                "url": "https://www.kapruka.com/online/automobile/price/engine_oils_and_lubricants"
+              },
+              {
+                "name": "Helmet",
+                "url": "https://www.kapruka.com/online/automobile/price/helmet"
+              },
+              {
+                "name": "Hybrid Auto Care",
+                "url": "https://www.kapruka.com/online/automobile/price/hybrid_auto_care"
+              },
+              {
+                "name": "Modifications Accessories",
+                "url": "https://www.kapruka.com/online/automobile/price/modifications_accessories"
+              },
+              {
+                "name": "Motor Parts Accessories",
+                "url": "https://www.kapruka.com/online/automobile/price/motor_parts_accessories"
+              },
+              {
+                "name": "Motorbike Accessories",
+                "url": "https://www.kapruka.com/online/automobile/price/motorbike_accessories"
+              },
+              {
+                "name": "Tires And Wheels",
+                "url": "https://www.kapruka.com/online/automobile/price/tires_and_wheels"
+              },
+              {
+                "name": "Tools And Equipment",
+                "url": "https://www.kapruka.com/online/automobile/price/tools_and_equipment"
+              },
+              {
+                "name": "Vehicle Service Packages",
+                "url": "https://www.kapruka.com/online/automobile/price/vehicle_service_packages"
+              }
+            ]
+          },
+          {
+            "name": "Ayurvedic",
+            "url": "https://www.kapruka.com/online/ayurvedic",
+            "children": [
+              {
+                "name": "Balm",
+                "url": "https://www.kapruka.com/online/ayurvedic/price/balm"
+              },
+              {
+                "name": "Other",
+                "url": "https://www.kapruka.com/online/ayurvedic/price/other"
+              },
+              {
+                "name": "Pills",
+                "url": "https://www.kapruka.com/online/ayurvedic/price/pills"
+              }
+            ]
+          },
+          {
+            "name": "Bicycle",
+            "url": "https://www.kapruka.com/online/bicycles",
+            "children": [
+              {
+                "name": "Bike Helmets And Accessories",
+                "url": "https://www.kapruka.com/online/bicycles/price/bike_helmets_and_accessories"
+              },
+              {
+                "name": "Bike Tires And Tubes",
+                "url": "https://www.kapruka.com/online/bicycles/price/bike_tires_and_tubes"
+              },
+              {
+                "name": "Cruiser Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/cruiser_bicycles"
+              },
+              {
+                "name": "Electric Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/electric_bicycles"
+              },
+              {
+                "name": "Folding Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/folding_bicycles"
+              },
+              {
+                "name": "Hybrid Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/hybrid_bicycles"
+              },
+              {
+                "name": "Kids Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/kids_bicycles"
+              },
+              {
+                "name": "Kids Electric Vehicles",
+                "url": "https://www.kapruka.com/online/bicycles/price/kids_electric_vehicles"
+              },
+              {
+                "name": "Kids Push Rideons",
+                "url": "https://www.kapruka.com/online/bicycles/price/kids_push_rideons"
+              },
+              {
+                "name": "Kids Scooters",
+                "url": "https://www.kapruka.com/online/bicycles/price/kids_scooters"
+              },
+              {
+                "name": "Kids Tricycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/kids_tricycles"
+              },
+              {
+                "name": "Mountain Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/mountain_bicycles"
+              },
+              {
+                "name": "Off Road Bicycles",
+                "url": "https://www.kapruka.com/online/bicycles/price/off_road_bicycles"
+              },
+              {
+                "name": "Skateboards",
+                "url": "https://www.kapruka.com/online/bicycles/price/skateboards"
+              },
+              {
+                "name": "Special Bicycle Deal",
+                "url": "https://www.kapruka.com/online/bicycles/price/special_bicycle_deal"
+              }
+            ]
+          },
+          {
+            "name": "Books",
+            "url": "https://www.kapruka.com/online/books",
+            "children": [
+              {
+                "name": "Academic / Reference",
+                "url": "https://www.kapruka.com/online/books/price/academic_-and-_reference"
+              },
+              {
+                "name": "Architecture and Design",
+                "url": "https://www.kapruka.com/online/books/price/architecture_and_design"
+              },
+              {
+                "name": "Art Design and Photography",
+                "url": "https://www.kapruka.com/online/books/price/art_design_and_photography"
+              },
+              {
+                "name": "Biography",
+                "url": "https://www.kapruka.com/online/books/price/biography"
+              },
+              {
+                "name": "CD and DVD",
+                "url": "https://www.kapruka.com/online/books/price/cd_and_dvd"
+              },
+              {
+                "name": "Children`s Book",
+                "url": "https://www.kapruka.com/online/books/price/children`s_book"
+              },
+              {
+                "name": "Comics and Graphic",
+                "url": "https://www.kapruka.com/online/books/price/comics_and_graphic"
+              },
+              {
+                "name": "Computers and Technology",
+                "url": "https://www.kapruka.com/online/books/price/computers_and_technology"
+              },
+              {
+                "name": "Cookery",
+                "url": "https://www.kapruka.com/online/books/price/cookery"
+              },
+              {
+                "name": "Education And Textbooks",
+                "url": "https://www.kapruka.com/online/books/price/education_and_textbooks"
+              },
+              {
+                "name": "Enviornment",
+                "url": "https://www.kapruka.com/online/books/price/enviornment"
+              },
+              {
+                "name": "Fiction and Literature",
+                "url": "https://www.kapruka.com/online/books/price/fiction_and_literature"
+              },
+              {
+                "name": "General Knowledge",
+                "url": "https://www.kapruka.com/online/books/price/general_knowledge"
+              },
+              {
+                "name": "Health and Lifestyle",
+                "url": "https://www.kapruka.com/online/books/price/health_and_lifestyle"
+              },
+              {
+                "name": "History and Social Science",
+                "url": "https://www.kapruka.com/online/books/price/history_and_social_science"
+              },
+              {
+                "name": "Hobbies and Crafts",
+                "url": "https://www.kapruka.com/online/books/price/hobbies_and_crafts"
+              },
+              {
+                "name": "Home / Garden",
+                "url": "https://www.kapruka.com/online/books/price/home_-and-_garden"
+              },
+              {
+                "name": "Music and Entertainment",
+                "url": "https://www.kapruka.com/online/books/price/music_and_entertainment"
+              },
+              {
+                "name": "Non Fiction",
+                "url": "https://www.kapruka.com/online/books/price/non_fiction"
+              },
+              {
+                "name": "Novel",
+                "url": "https://www.kapruka.com/online/books/price/novel"
+              },
+              {
+                "name": "Offers",
+                "url": "https://www.kapruka.com/online/books/price/offers"
+              },
+              {
+                "name": "Preschool",
+                "url": "https://www.kapruka.com/online/books/price/preschool"
+              },
+              {
+                "name": "Reference",
+                "url": "https://www.kapruka.com/online/books/price/reference"
+              },
+              {
+                "name": "Religion / Beliefs",
+                "url": "https://www.kapruka.com/online/books/price/religion_-and-_beliefs"
+              },
+              {
+                "name": "Self Help and Personal Development",
+                "url": "https://www.kapruka.com/online/books/price/self_help_and_personal_development"
+              },
+              {
+                "name": "Translations",
+                "url": "https://www.kapruka.com/online/books/price/translations"
+              },
+              {
+                "name": "Travel / Leisure",
+                "url": "https://www.kapruka.com/online/books/price/travel_-and-_leisure"
+              },
+              {
+                "name": "Young and Adult",
+                "url": "https://www.kapruka.com/online/books/price/young_and_adult"
+              }
+            ]
+          },
+          {
+            "name": "Chocolates",
+            "url": "https://www.kapruka.com/online/chocolates",
+            "children": [
+              {
+                "name": "5 Star Hotels",
+                "url": "https://www.kapruka.com/online/chocolates/price/5_star_hotels"
+              },
+              {
+                "name": "Anods Cocoa",
+                "url": "https://www.kapruka.com/online/chocolates/price/anods_cocoa"
+              },
+              {
+                "name": "Bounty Chocolate",
+                "url": "https://www.kapruka.com/online/chocolates/price/bounty_chocolate"
+              },
+              {
+                "name": "Bueno",
+                "url": "https://www.kapruka.com/online/chocolates/price/bueno"
+              },
+              {
+                "name": "Cadbury",
+                "url": "https://www.kapruka.com/online/chocolates/price/cadbury"
+              },
+              {
+                "name": "Chocolate Hampers",
+                "url": "https://www.kapruka.com/online/chocolates/price/chocolate_hampers"
+              },
+              {
+                "name": "Ferrero Rocher",
+                "url": "https://www.kapruka.com/online/chocolates/price/ferrero_rocher"
+              },
+              {
+                "name": "Gerard Mendis Chocolatier",
+                "url": "https://www.kapruka.com/online/chocolates/price/gerard_mendis_chocolatier"
+              },
+              {
+                "name": "Godiva",
+                "url": "https://www.kapruka.com/online/chocolates/price/godiva"
+              },
+              {
+                "name": "Gummies",
+                "url": "https://www.kapruka.com/online/chocolates/price/gummies"
+              },
+              {
+                "name": "Hersheys",
+                "url": "https://www.kapruka.com/online/chocolates/price/hersheys"
+              },
+              {
+                "name": "Home Made Confectioneries",
+                "url": "https://www.kapruka.com/online/chocolates/price/home_made_confectioneries"
+              },
+              {
+                "name": "Java",
+                "url": "https://www.kapruka.com/online/chocolates/price/java"
+              },
+              {
+                "name": "Kandos",
+                "url": "https://www.kapruka.com/online/chocolates/price/kandos"
+              },
+              {
+                "name": "Kapruka Chocolates",
+                "url": "https://www.kapruka.com/online/chocolates/price/kapruka_chocolates"
+              },
+              {
+                "name": "Kitkat",
+                "url": "https://www.kapruka.com/online/chocolates/price/kitkat"
+              },
+              {
+                "name": "Lindt",
+                "url": "https://www.kapruka.com/online/chocolates/price/lindt"
+              },
+              {
+                "name": "M n M`s",
+                "url": "https://www.kapruka.com/online/chocolates/price/m_n_m`s"
+              },
+              {
+                "name": "Mars",
+                "url": "https://www.kapruka.com/online/chocolates/price/mars"
+              },
+              {
+                "name": "Milka",
+                "url": "https://www.kapruka.com/online/chocolates/price/milka"
+              },
+              {
+                "name": "Nestle",
+                "url": "https://www.kapruka.com/online/chocolates/price/nestle"
+              },
+              {
+                "name": "Revello",
+                "url": "https://www.kapruka.com/online/chocolates/price/revello"
+              },
+              {
+                "name": "Ritzbury",
+                "url": "https://www.kapruka.com/online/chocolates/price/ritzbury"
+              },
+              {
+                "name": "Snickers",
+                "url": "https://www.kapruka.com/online/chocolates/price/snickers"
+              },
+              {
+                "name": "Sweet Buds",
+                "url": "https://www.kapruka.com/online/chocolates/price/sweet_buds"
+              },
+              {
+                "name": "Toblerone",
+                "url": "https://www.kapruka.com/online/chocolates/price/toblerone"
+              },
+              {
+                "name": "Twix",
+                "url": "https://www.kapruka.com/online/chocolates/price/twix"
+              },
+              {
+                "name": "Zellers",
+                "url": "https://www.kapruka.com/online/chocolates/price/zellers"
+              },
+              {
+                "name": "Royal French Chocolates",
+                "url": "https://www.kapruka.com/online/chocolates/price/royal_french_chocolates"
+              }
+            ]
+          },
+          {
+            "name": "Clothing",
+            "url": "https://www.kapruka.com/online/clothing",
+            "children": [
+              {
+                "name": "Kids Clothing",
+                "url": "https://www.kapruka.com/online/clothing/price/kids_clothing"
+              },
+              {
+                "name": "Mens Clothing",
+                "url": "https://www.kapruka.com/online/clothing/price/mens_clothing"
+              },
+              {
+                "name": "Saree",
+                "url": "https://www.kapruka.com/online/clothing/price/saree"
+              },
+              {
+                "name": "Saree Blouse",
+                "url": "https://www.kapruka.com/online/clothing/price/saree_blouse"
+              },
+              {
+                "name": "Sportswear",
+                "url": "https://www.kapruka.com/online/clothing/price/sportswear"
+              },
+              {
+                "name": "Unisex Clothing",
+                "url": "https://www.kapruka.com/online/clothing/price/unisex_clothing"
+              },
+              {
+                "name": "Women Activewear",
+                "url": "https://www.kapruka.com/online/clothing/price/women_activewear"
+              },
+              {
+                "name": "Womens Clothing",
+                "url": "https://www.kapruka.com/online/clothing/price/womens_clothing"
+              },
+              {
+                "name": "Clothing Gift Sets",
+                "url": "https://www.kapruka.com/online/clothing/price/clothing_gift_sets"
+              },
+              {
+                "name": "Mens Activewear",
+                "url": "https://www.kapruka.com/online/clothing/price/mens_activewear"
+              }
+            ]
+          },
+          {
+            "name": "combopack",
+            "url": "https://www.kapruka.com/online/combogifts",
+            "children": [
+              {
+                "name": "Cake And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/cake_and_flower"
+              },
+              {
+                "name": "Choco Gift",
+                "url": "https://www.kapruka.com/online/combogifts/price/choco_gift"
+              },
+              {
+                "name": "Choco Gift And Cake",
+                "url": "https://www.kapruka.com/online/combogifts/price/choco_gift_and_cake"
+              },
+              {
+                "name": "Chocolate And Fashion",
+                "url": "https://www.kapruka.com/online/combogifts/price/chocolate_and_fashion"
+              },
+              {
+                "name": "Chocolate and Teddy And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/chocolate_and_teddy_and_flower"
+              },
+              {
+                "name": "Clothing And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/clothing_and_flower"
+              },
+              {
+                "name": "Electronic Gifts And Teddy",
+                "url": "https://www.kapruka.com/online/combogifts/price/electronic_gifts_and_teddy"
+              },
+              {
+                "name": "Gift Set And Cake",
+                "url": "https://www.kapruka.com/online/combogifts/price/gift_set_and_cake"
+              },
+              {
+                "name": "Gift Set And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/gift_set_and_flower"
+              },
+              {
+                "name": "Gift Set And Teddy",
+                "url": "https://www.kapruka.com/online/combogifts/price/gift_set_and_teddy"
+              },
+              {
+                "name": "Kids Combo Gift",
+                "url": "https://www.kapruka.com/online/combogifts/price/kids_combo_gift"
+              },
+              {
+                "name": "Teddy And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/teddy_and_flower"
+              },
+              {
+                "name": "Clothing And Chocolates",
+                "url": "https://www.kapruka.com/online/combogifts/price/clothing_and_chocolates"
+              },
+              {
+                "name": "Clothing And Fashion",
+                "url": "https://www.kapruka.com/online/combogifts/price/clothing_and_fashion"
+              },
+              {
+                "name": "Flower And Fashion",
+                "url": "https://www.kapruka.com/online/combogifts/price/flower_and_fashion"
+              },
+              {
+                "name": "Fruits And Flower",
+                "url": "https://www.kapruka.com/online/combogifts/price/fruits_and_flower"
+              }
+            ]
+          },
+          {
+            "name": "Cosmetics",
+            "url": "https://www.kapruka.com/online/cosmetics",
+            "children": [
+              {
+                "name": "Beauty Tools And Accessories",
+                "url": "https://www.kapruka.com/online/cosmetics/price/beauty_tools_and_accessories"
+              },
+              {
+                "name": "Body Care",
+                "url": "https://www.kapruka.com/online/cosmetics/price/body_care"
+              },
+              {
+                "name": "Gift Sets",
+                "url": "https://www.kapruka.com/online/cosmetics/price/gift_sets"
+              },
+              {
+                "name": "Hair Care",
+                "url": "https://www.kapruka.com/online/cosmetics/price/hair_care"
+              },
+              {
+                "name": "Makeup",
+                "url": "https://www.kapruka.com/online/cosmetics/price/makeup"
+              },
+              {
+                "name": "Men`s Grooming",
+                "url": "https://www.kapruka.com/online/cosmetics/price/men`s_grooming"
+              },
+              {
+                "name": "Nail Care",
+                "url": "https://www.kapruka.com/online/cosmetics/price/nail_care"
+              },
+              {
+                "name": "Skin Care",
+                "url": "https://www.kapruka.com/online/cosmetics/price/skin_care"
+              },
+              {
+                "name": "Sun Protection",
+                "url": "https://www.kapruka.com/online/cosmetics/price/sun_protection"
+              },
+              {
+                "name": "Janet",
+                "url": "https://www.kapruka.com/online/cosmetics/price/janet"
+              },
+              {
+                "name": "Luvesence",
+                "url": "https://www.kapruka.com/online/cosmetics/price/luvesence"
+              }
+            ]
+          },
+          {
+            "name": "Curd",
+            "url": "https://www.kapruka.com/online/curd"
+          },
+          {
+            "name": "Electronic",
+            "url": "https://www.kapruka.com/online/electronics",
+            "children": [
+              {
+                "name": "Audio And Home Entertainment",
+                "url": "https://www.kapruka.com/online/electronics/price/audio_and_home_entertainment"
+              },
+              {
+                "name": "Batteries And Chargers",
+                "url": "https://www.kapruka.com/online/electronics/price/batteries_and_chargers"
+              },
+              {
+                "name": "Cables And Connecters",
+                "url": "https://www.kapruka.com/online/electronics/price/cables_and_connecters"
+              },
+              {
+                "name": "Cameras And Photography",
+                "url": "https://www.kapruka.com/online/electronics/price/cameras_and_photography"
+              },
+              {
+                "name": "Computers And Accessories",
+                "url": "https://www.kapruka.com/online/electronics/price/computers_and_accessories"
+              },
+              {
+                "name": "DIY And Hobby Electronics",
+                "url": "https://www.kapruka.com/online/electronics/price/diy_and_hobby_electronics"
+              },
+              {
+                "name": "Gaming",
+                "url": "https://www.kapruka.com/online/electronics/price/gaming"
+              },
+              {
+                "name": "Home Appliances",
+                "url": "https://www.kapruka.com/online/electronics/price/home_appliances"
+              },
+              {
+                "name": "Kitchen Appliances",
+                "url": "https://www.kapruka.com/online/electronics/price/kitchen_appliances"
+              },
+              {
+                "name": "Light and Power",
+                "url": "https://www.kapruka.com/online/electronics/price/light_and_power"
+              },
+              {
+                "name": "Mobile Phone Accessories",
+                "url": "https://www.kapruka.com/online/electronics/price/mobile_phone_accessories"
+              },
+              {
+                "name": "Mobile Phones",
+                "url": "https://www.kapruka.com/online/electronics/price/mobile_phones"
+              },
+              {
+                "name": "Networking Devices",
+                "url": "https://www.kapruka.com/online/electronics/price/networking_devices"
+              },
+              {
+                "name": "Personal Care",
+                "url": "https://www.kapruka.com/online/electronics/price/personal_care"
+              },
+              {
+                "name": "Smart Home",
+                "url": "https://www.kapruka.com/online/electronics/price/smart_home"
+              },
+              {
+                "name": "Storage And Memory",
+                "url": "https://www.kapruka.com/online/electronics/price/storage_and_memory"
+              },
+              {
+                "name": "Tablets And Accessories",
+                "url": "https://www.kapruka.com/online/electronics/price/tablets_and_accessories"
+              },
+              {
+                "name": "Tools and Machinery",
+                "url": "https://www.kapruka.com/online/electronics/price/tools_and_machinery"
+              },
+              {
+                "name": "Wearable Technology",
+                "url": "https://www.kapruka.com/online/electronics/price/wearable_technology"
+              },
+              {
+                "name": "Accessories and Gadgets",
+                "url": "https://www.kapruka.com/online/electronics/price/accessories_and_gadgets"
+              }
+            ]
+          },
+          {
+            "name": "Fashion",
+            "url": "https://www.kapruka.com/online/fashion",
+            "children": [
+              {
+                "name": "Belts",
+                "url": "https://www.kapruka.com/online/fashion/price/belts"
+              },
+              {
+                "name": "Eyewear Accessories",
+                "url": "https://www.kapruka.com/online/fashion/price/eyewear_accessories"
+              },
+              {
+                "name": "Gents Shoes",
+                "url": "https://www.kapruka.com/online/fashion/price/gents_shoes"
+              },
+              {
+                "name": "Handbags and Travel Accessories",
+                "url": "https://www.kapruka.com/online/fashion/price/handbags_and_travel_accessories"
+              },
+              {
+                "name": "Headwear",
+                "url": "https://www.kapruka.com/online/fashion/price/headwear"
+              },
+              {
+                "name": "Kids Accessories",
+                "url": "https://www.kapruka.com/online/fashion/price/kids_accessories"
+              },
+              {
+                "name": "Kids Shoes",
+                "url": "https://www.kapruka.com/online/fashion/price/kids_shoes"
+              },
+              {
+                "name": "Ladies Shoes",
+                "url": "https://www.kapruka.com/online/fashion/price/ladies_shoes"
+              },
+              {
+                "name": "Men`s Accessories",
+                "url": "https://www.kapruka.com/online/fashion/price/men`s_accessories"
+              },
+              {
+                "name": "Umbrellas",
+                "url": "https://www.kapruka.com/online/fashion/price/umbrellas"
+              },
+              {
+                "name": "Unisex Shoes",
+                "url": "https://www.kapruka.com/online/fashion/price/unisex_shoes"
+              },
+              {
+                "name": "Women`s Accessories",
+                "url": "https://www.kapruka.com/online/fashion/price/women`s_accessories"
+              },
+              {
+                "name": "Fashion Gift Sets",
+                "url": "https://www.kapruka.com/online/fashion/price/fashion_gift_sets"
+              }
+            ]
+          },
+          {
+            "name": "Fruits",
+            "url": "https://www.kapruka.com/online/fruitbaskets",
+            "children": [
+              {
+                "name": "Basket",
+                "url": "https://www.kapruka.com/online/fruitbaskets/price/basket"
+              },
+              {
+                "name": "Common",
+                "url": "https://www.kapruka.com/online/fruitbaskets/price/common"
+              },
+              {
+                "name": "Fruit Basket",
+                "url": "https://www.kapruka.com/online/fruitbaskets/price/fruit_basket"
+              },
+              {
+                "name": "Fruits",
+                "url": "https://www.kapruka.com/online/fruitbaskets/price/fruits"
+              },
+              {
+                "name": "Seasonal",
+                "url": "https://www.kapruka.com/online/fruitbaskets/price/seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Giftcert",
+            "url": "https://www.kapruka.com/online/giftvouchers",
+            "children": [
+              {
+                "name": "Apparel Shops",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/apparel_shops"
+              },
+              {
+                "name": "Book Stores",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/book_stores"
+              },
+              {
+                "name": "Hotels and Restaurants",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/hotels_and_restaurants"
+              },
+              {
+                "name": "Household",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/household"
+              },
+              {
+                "name": "Jewellery",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/jewellery"
+              },
+              {
+                "name": "Medical",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/medical"
+              },
+              {
+                "name": "Phone Cards",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/phone_cards"
+              },
+              {
+                "name": "Salons And Spas",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/salons_and_spas"
+              },
+              {
+                "name": "Special Occasions",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/special_occasions"
+              },
+              {
+                "name": "Super Markets",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/super_markets"
+              },
+              {
+                "name": "Tickets",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/tickets"
+              },
+              {
+                "name": "Tours",
+                "url": "https://www.kapruka.com/online/giftvouchers/price/tours"
+              }
+            ]
+          },
+          {
+            "name": "Giftset",
+            "url": "https://www.kapruka.com/online/giftset",
+            "children": [
+              {
+                "name": "Gift Sets For Couples",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_couples"
+              },
+              {
+                "name": "Gift Sets For Dad",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_dad"
+              },
+              {
+                "name": "Gift Sets For Her",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_her"
+              },
+              {
+                "name": "Gift Sets For Him",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_him"
+              },
+              {
+                "name": "Gift Sets For Kids",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_kids"
+              },
+              {
+                "name": "Gift Sets For Mom",
+                "url": "https://www.kapruka.com/online/giftset/price/gift_sets_for_mom"
+              }
+            ]
+          },
+          {
+            "name": "GreetingCards",
+            "url": "https://www.kapruka.com/online/greetingcards",
+            "children": [
+              {
+                "name": "Newborn Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/newborn_cards"
+              },
+              {
+                "name": "Seasonal Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/seasonal_cards"
+              },
+              {
+                "name": "Sympathy and Condolence",
+                "url": "https://www.kapruka.com/online/greetingcards/price/sympathy_and_condolence"
+              },
+              {
+                "name": "Thank You Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/thank_you_cards"
+              },
+              {
+                "name": "Wedding Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/wedding_cards"
+              },
+              {
+                "name": "Birthday Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/birthday_cards"
+              },
+              {
+                "name": "Anniversary Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/anniversary_cards"
+              },
+              {
+                "name": "Graduation Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/graduation_cards"
+              },
+              {
+                "name": "Friendship and Thinking of You Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/friendship_and_thinking_of_you_cards"
+              },
+              {
+                "name": "Love and Romance Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/love_and_romance_cards"
+              },
+              {
+                "name": "Congratulations Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/congratulations_cards"
+              },
+              {
+                "name": "Funny Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/funny_cards"
+              },
+              {
+                "name": "Get Well Soon Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/get_well_soon_cards"
+              },
+              {
+                "name": "Naughty Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/naughty_cards"
+              },
+              {
+                "name": "Miss You Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/miss_you_cards"
+              },
+              {
+                "name": "I Am Sorry Cards",
+                "url": "https://www.kapruka.com/online/greetingcards/price/i_am_sorry_cards"
+              }
+            ]
+          },
+          {
+            "name": "Grocery",
+            "url": "https://www.kapruka.com/online/grocery",
+            "children": [
+              {
+                "name": "Seafood",
+                "url": "https://www.kapruka.com/online/grocery/price/seafood"
+              },
+              {
+                "name": "Frozen Food",
+                "url": "https://www.kapruka.com/online/grocery/price/frozen_food"
+              },
+              {
+                "name": "Baby Food And Nutrition",
+                "url": "https://www.kapruka.com/online/grocery/price/baby_food_and_nutrition"
+              },
+              {
+                "name": "Bagged Food",
+                "url": "https://www.kapruka.com/online/grocery/price/bagged_food"
+              },
+              {
+                "name": "Bakery/Spreads/Cereals",
+                "url": "https://www.kapruka.com/online/grocery/price/bakery-and-spreads-and-cereals"
+              },
+              {
+                "name": "Beverages",
+                "url": "https://www.kapruka.com/online/grocery/price/beverages"
+              },
+              {
+                "name": "Canned Food",
+                "url": "https://www.kapruka.com/online/grocery/price/canned_food"
+              },
+              {
+                "name": "Cleansers",
+                "url": "https://www.kapruka.com/online/grocery/price/cleansers"
+              },
+              {
+                "name": "Condiments",
+                "url": "https://www.kapruka.com/online/grocery/price/condiments"
+              },
+              {
+                "name": "Confectionery and Biscuits",
+                "url": "https://www.kapruka.com/online/grocery/price/confectionery_and_biscuits"
+              },
+              {
+                "name": "Dairy Products",
+                "url": "https://www.kapruka.com/online/grocery/price/dairy_products"
+              },
+              {
+                "name": "Dessert",
+                "url": "https://www.kapruka.com/online/grocery/price/dessert"
+              },
+              {
+                "name": "Eggs and Oil",
+                "url": "https://www.kapruka.com/online/grocery/price/eggs_and_oil"
+              },
+              {
+                "name": "Flour / Instant Mixes",
+                "url": "https://www.kapruka.com/online/grocery/price/flour_-and-_instant_mixes"
+              },
+              {
+                "name": "Global Food",
+                "url": "https://www.kapruka.com/online/grocery/price/global_food"
+              },
+              {
+                "name": "Juice / Drinks",
+                "url": "https://www.kapruka.com/online/grocery/price/juice_-and-_drinks"
+              },
+              {
+                "name": "Liquor",
+                "url": "https://www.kapruka.com/online/grocery/price/liquor"
+              },
+              {
+                "name": "Non Alcoholic Wine",
+                "url": "https://www.kapruka.com/online/grocery/price/non_alcoholic_wine"
+              },
+              {
+                "name": "Organic/Homemade Products",
+                "url": "https://www.kapruka.com/online/grocery/price/organic-and-homemade_products"
+              },
+              {
+                "name": "Pasta And Noodles",
+                "url": "https://www.kapruka.com/online/grocery/price/pasta_and_noodles"
+              },
+              {
+                "name": "Pest Control",
+                "url": "https://www.kapruka.com/online/grocery/price/pest_control"
+              },
+              {
+                "name": "Rice",
+                "url": "https://www.kapruka.com/online/grocery/price/rice"
+              },
+              {
+                "name": "Snacks And Sweets",
+                "url": "https://www.kapruka.com/online/grocery/price/snacks_and_sweets"
+              },
+              {
+                "name": "Special Offers",
+                "url": "https://www.kapruka.com/online/grocery/price/special_offers"
+              },
+              {
+                "name": "Specialty Foods",
+                "url": "https://www.kapruka.com/online/grocery/price/specialty_foods"
+              },
+              {
+                "name": "Spices And Seasoning",
+                "url": "https://www.kapruka.com/online/grocery/price/spices_and_seasoning"
+              },
+              {
+                "name": "Tobacco",
+                "url": "https://www.kapruka.com/online/grocery/price/tobacco"
+              },
+              {
+                "name": "Wellness",
+                "url": "https://www.kapruka.com/online/grocery/price/wellness"
+              }
+            ]
+          },
+          {
+            "name": "Household",
+            "url": "https://www.kapruka.com/online/home_lifestyle",
+            "children": [
+              {
+                "name": "Bathware",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/bathware"
+              },
+              {
+                "name": "Bedroom",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/bedroom"
+              },
+              {
+                "name": "Cleaning Tools and Accessories",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/cleaning_tools_and_accessories"
+              },
+              {
+                "name": "Electrical Solutions",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/electrical_solutions"
+              },
+              {
+                "name": "Fire Crackers",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/fire_crackers"
+              },
+              {
+                "name": "Foldable Home Appliances",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/foldable_home_appliances"
+              },
+              {
+                "name": "Furniture",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/furniture"
+              },
+              {
+                "name": "Gardening",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/gardening"
+              },
+              {
+                "name": "Home Decor and Accessories",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/home_decor_and_accessories"
+              },
+              {
+                "name": "Housewarming Gift Sets",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/housewarming_gift_sets"
+              },
+              {
+                "name": "Kitchen and Dining",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/kitchen_and_dining"
+              },
+              {
+                "name": "Laundry and Cleaning",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/laundry_and_cleaning"
+              },
+              {
+                "name": "Mugs",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/mugs"
+              },
+              {
+                "name": "Plants and Gardening",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/plants_and_gardening"
+              },
+              {
+                "name": "Porcelain",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/porcelain"
+              },
+              {
+                "name": "Sewing Machines",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/sewing_machines"
+              },
+              {
+                "name": "Tools / DIY / Outdoor",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/tools_-and-_diy_-and-_outdoor"
+              },
+              {
+                "name": "Wall Art And Decor",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/wall_art_and_decor"
+              },
+              {
+                "name": "Screw You",
+                "url": "https://www.kapruka.com/online/home_lifestyle/price/screw_you"
+              }
+            ]
+          },
+          {
+            "name": "Jewellery",
+            "url": "https://www.kapruka.com/online/jewellery",
+            "children": [
+              {
+                "name": "Alankara Diamond Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/alankara_diamond_jewelry"
+              },
+              {
+                "name": "Arthur Jewelry Shop",
+                "url": "https://www.kapruka.com/online/jewellery/price/arthur_jewelry_shop"
+              },
+              {
+                "name": "Chamathka",
+                "url": "https://www.kapruka.com/online/jewellery/price/chamathka"
+              },
+              {
+                "name": "Gold Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/gold_jewelry"
+              },
+              {
+                "name": "Kids Fashion Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/kids_fashion_jewelry"
+              },
+              {
+                "name": "Mallika Hemachandra",
+                "url": "https://www.kapruka.com/online/jewellery/price/mallika_hemachandra"
+              },
+              {
+                "name": "Men`s Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/men`s_jewelry"
+              },
+              {
+                "name": "Raja Jewelers",
+                "url": "https://www.kapruka.com/online/jewellery/price/raja_jewelers"
+              },
+              {
+                "name": "Ravi Jewelers",
+                "url": "https://www.kapruka.com/online/jewellery/price/ravi_jewelers"
+              },
+              {
+                "name": "Stone N String",
+                "url": "https://www.kapruka.com/online/jewellery/price/stone_n_string"
+              },
+              {
+                "name": "Swarna Mahal",
+                "url": "https://www.kapruka.com/online/jewellery/price/swarna_mahal"
+              },
+              {
+                "name": "Tash Gem And Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/tash_gem_and_jewelry"
+              },
+              {
+                "name": "Vogue Jewelers",
+                "url": "https://www.kapruka.com/online/jewellery/price/vogue_jewelers"
+              },
+              {
+                "name": "Watches",
+                "url": "https://www.kapruka.com/online/jewellery/price/watches"
+              },
+              {
+                "name": "Women`s Jewelry",
+                "url": "https://www.kapruka.com/online/jewellery/price/women`s_jewelry"
+              }
+            ]
+          },
+          {
+            "name": "KidsToys",
+            "url": "https://www.kapruka.com/online/toys",
+            "children": [
+              {
+                "name": "Action Figures And Playsets",
+                "url": "https://www.kapruka.com/online/toys/price/action_figures_and_playsets"
+              },
+              {
+                "name": "Arts And Crafts",
+                "url": "https://www.kapruka.com/online/toys/price/arts_and_crafts"
+              },
+              {
+                "name": "Board Games And Puzzles",
+                "url": "https://www.kapruka.com/online/toys/price/board_games_and_puzzles"
+              },
+              {
+                "name": "Building Blocks And Lego Sets",
+                "url": "https://www.kapruka.com/online/toys/price/building_blocks_and_lego_sets"
+              },
+              {
+                "name": "Dolls And Dollhouses",
+                "url": "https://www.kapruka.com/online/toys/price/dolls_and_dollhouses"
+              },
+              {
+                "name": "Educational And Learning Toys",
+                "url": "https://www.kapruka.com/online/toys/price/educational_and_learning_toys"
+              },
+              {
+                "name": "Hot Wheels And Toy Vehicles",
+                "url": "https://www.kapruka.com/online/toys/price/hot_wheels_and_toy_vehicles"
+              },
+              {
+                "name": "Musical Instruments For Kids",
+                "url": "https://www.kapruka.com/online/toys/price/musical_instruments_for_kids"
+              },
+              {
+                "name": "Outdoor Toys",
+                "url": "https://www.kapruka.com/online/toys/price/outdoor_toys"
+              },
+              {
+                "name": "Puppets",
+                "url": "https://www.kapruka.com/online/toys/price/puppets"
+              },
+              {
+                "name": "Remote Cars",
+                "url": "https://www.kapruka.com/online/toys/price/remote_cars"
+              },
+              {
+                "name": "Role Playing and Dress Up Playsets",
+                "url": "https://www.kapruka.com/online/toys/price/role_playing_and_dress_up_playsets"
+              },
+              {
+                "name": "Toy Bundles",
+                "url": "https://www.kapruka.com/online/toys/price/toy_bundles"
+              },
+              {
+                "name": "Die Cast Model Cars",
+                "url": "https://www.kapruka.com/online/toys/price/die_cast_model_cars"
+              }
+            ]
+          },
+          {
+            "name": "Liquor",
+            "url": "https://www.kapruka.com/online/liquor",
+            "children": [
+              {
+                "name": "Beer",
+                "url": "https://www.kapruka.com/online/liquor/price/beer"
+              },
+              {
+                "name": "Champaign And Vodka",
+                "url": "https://www.kapruka.com/online/liquor/price/champaign_and_vodka"
+              },
+              {
+                "name": "Gift Set",
+                "url": "https://www.kapruka.com/online/liquor/price/gift_set"
+              },
+              {
+                "name": "Local Liquor",
+                "url": "https://www.kapruka.com/online/liquor/price/local_liquor"
+              },
+              {
+                "name": "Whisky And Brandy",
+                "url": "https://www.kapruka.com/online/liquor/price/whisky_and_brandy"
+              },
+              {
+                "name": "Wine",
+                "url": "https://www.kapruka.com/online/liquor/price/wine"
+              }
+            ]
+          },
+          {
+            "name": "BabyItems",
+            "url": "https://www.kapruka.com/online/baby",
+            "children": [
+              {
+                "name": "Baby Gear",
+                "url": "https://www.kapruka.com/online/baby/price/baby_gear"
+              },
+              {
+                "name": "Baby Gift Packs",
+                "url": "https://www.kapruka.com/online/baby/price/baby_gift_packs"
+              },
+              {
+                "name": "Bath and Hygiene",
+                "url": "https://www.kapruka.com/online/baby/price/bath_and_hygiene"
+              },
+              {
+                "name": "Clothing and Apparel",
+                "url": "https://www.kapruka.com/online/baby/price/clothing_and_apparel"
+              },
+              {
+                "name": "Diapering and Baby Care",
+                "url": "https://www.kapruka.com/online/baby/price/diapering_and_baby_care"
+              },
+              {
+                "name": "Feeding Accessories",
+                "url": "https://www.kapruka.com/online/baby/price/feeding_accessories"
+              },
+              {
+                "name": "Feeding and Nursing",
+                "url": "https://www.kapruka.com/online/baby/price/feeding_and_nursing"
+              },
+              {
+                "name": "Food and Nutrition",
+                "url": "https://www.kapruka.com/online/baby/price/food_and_nutrition"
+              },
+              {
+                "name": "Health and Wellness For Moms",
+                "url": "https://www.kapruka.com/online/baby/price/health_and_wellness_for_moms"
+              },
+              {
+                "name": "Maternity Products",
+                "url": "https://www.kapruka.com/online/baby/price/maternity_products"
+              },
+              {
+                "name": "Nursery Furniture And Decor",
+                "url": "https://www.kapruka.com/online/baby/price/nursery_furniture_and_decor"
+              },
+              {
+                "name": "Potty Training",
+                "url": "https://www.kapruka.com/online/baby/price/potty_training"
+              },
+              {
+                "name": "Safety and Health",
+                "url": "https://www.kapruka.com/online/baby/price/safety_and_health"
+              },
+              {
+                "name": "Toys and Entertainment",
+                "url": "https://www.kapruka.com/online/baby/price/toys_and_entertainment"
+              },
+              {
+                "name": "Travel and On The Go",
+                "url": "https://www.kapruka.com/online/baby/price/travel_and_on_the_go"
+              },
+              {
+                "name": "Baby Care Accessories",
+                "url": "https://www.kapruka.com/online/baby/price/baby_care_accessories"
+              }
+            ]
+          },
+          {
+            "name": "party",
+            "url": "https://www.kapruka.com/online/party",
+            "children": [
+              {
+                "name": "Costumes and Accessories",
+                "url": "https://www.kapruka.com/online/party/price/costumes_and_accessories"
+              },
+              {
+                "name": "Decorations",
+                "url": "https://www.kapruka.com/online/party/price/decorations"
+              },
+              {
+                "name": "Party Favours",
+                "url": "https://www.kapruka.com/online/party/price/party_favours"
+              },
+              {
+                "name": "Party Tableware",
+                "url": "https://www.kapruka.com/online/party/price/party_tableware"
+              },
+              {
+                "name": "Supplies",
+                "url": "https://www.kapruka.com/online/party/price/supplies"
+              }
+            ]
+          },
+          {
+            "name": "Perfumes",
+            "url": "https://www.kapruka.com/online/perfumes",
+            "children": [
+              {
+                "name": "Kid`s Perfume",
+                "url": "https://www.kapruka.com/online/perfumes/price/kid`s_perfume"
+              },
+              {
+                "name": "Men`s Perfumes",
+                "url": "https://www.kapruka.com/online/perfumes/price/men`s_perfumes"
+              },
+              {
+                "name": "Unisex Perfumes",
+                "url": "https://www.kapruka.com/online/perfumes/price/unisex_perfumes"
+              },
+              {
+                "name": "Women`s Perfumes",
+                "url": "https://www.kapruka.com/online/perfumes/price/women`s_perfumes"
+              }
+            ]
+          },
+          {
+            "name": "Pet",
+            "url": "https://www.kapruka.com/online/pet",
+            "children": [
+              {
+                "name": "Food And Treats",
+                "url": "https://www.kapruka.com/online/pet/price/food_and_treats"
+              },
+              {
+                "name": "Live Pets",
+                "url": "https://www.kapruka.com/online/pet/price/live_pets"
+              },
+              {
+                "name": "Pet Accessories",
+                "url": "https://www.kapruka.com/online/pet/price/pet_accessories"
+              },
+              {
+                "name": "Pet Health And Grooming",
+                "url": "https://www.kapruka.com/online/pet/price/pet_health_and_grooming"
+              },
+              {
+                "name": "Training Aids",
+                "url": "https://www.kapruka.com/online/pet/price/training_aids"
+              }
+            ]
+          },
+          {
+            "name": "Pharmacy",
+            "url": "https://www.kapruka.com/online/pharmacy",
+            "children": [
+              {
+                "name": "Adult Care And Orthopedic",
+                "url": "https://www.kapruka.com/online/pharmacy/price/adult_care_and_orthopedic"
+              },
+              {
+                "name": "Adult Toys",
+                "url": "https://www.kapruka.com/online/pharmacy/price/adult_toys"
+              },
+              {
+                "name": "Ayurveda Products",
+                "url": "https://www.kapruka.com/online/pharmacy/price/ayurveda_products"
+              },
+              {
+                "name": "Bone And Joint Pain",
+                "url": "https://www.kapruka.com/online/pharmacy/price/bone_and_joint_pain"
+              },
+              {
+                "name": "Capsules",
+                "url": "https://www.kapruka.com/online/pharmacy/price/capsules"
+              },
+              {
+                "name": "Cleaning Products",
+                "url": "https://www.kapruka.com/online/pharmacy/price/cleaning_products"
+              },
+              {
+                "name": "Health And Beauty",
+                "url": "https://www.kapruka.com/online/pharmacy/price/health_and_beauty"
+              },
+              {
+                "name": "Healthy Bundle",
+                "url": "https://www.kapruka.com/online/pharmacy/price/healthy_bundle"
+              },
+              {
+                "name": "Measurement Products",
+                "url": "https://www.kapruka.com/online/pharmacy/price/measurement_products"
+              },
+              {
+                "name": "Medical Care And Aid",
+                "url": "https://www.kapruka.com/online/pharmacy/price/medical_care_and_aid"
+              },
+              {
+                "name": "Medicine",
+                "url": "https://www.kapruka.com/online/pharmacy/price/medicine"
+              },
+              {
+                "name": "Mom And Baby Care",
+                "url": "https://www.kapruka.com/online/pharmacy/price/mom_and_baby_care"
+              },
+              {
+                "name": "Personal Care",
+                "url": "https://www.kapruka.com/online/pharmacy/price/personal_care"
+              },
+              {
+                "name": "Pill Containers And Accessories",
+                "url": "https://www.kapruka.com/online/pharmacy/price/pill_containers_and_accessories"
+              },
+              {
+                "name": "Sexual Wellness",
+                "url": "https://www.kapruka.com/online/pharmacy/price/sexual_wellness"
+              },
+              {
+                "name": "Surgical Accessories",
+                "url": "https://www.kapruka.com/online/pharmacy/price/surgical_accessories"
+              },
+              {
+                "name": "Vitamins And Supplements",
+                "url": "https://www.kapruka.com/online/pharmacy/price/vitamins_and_supplements"
+              },
+              {
+                "name": "Women Care",
+                "url": "https://www.kapruka.com/online/pharmacy/price/women_care"
+              }
+            ]
+          },
+          {
+            "name": "pirikara",
+            "url": "https://www.kapruka.com/online/pirikara",
+            "children": [
+              {
+                "name": "Pirikara",
+                "url": "https://www.kapruka.com/online/pirikara/price/pirikara"
+              },
+              {
+                "name": "Religious Audio And Video",
+                "url": "https://www.kapruka.com/online/pirikara/price/religious_audio_and_video"
+              },
+              {
+                "name": "Religious Decor",
+                "url": "https://www.kapruka.com/online/pirikara/price/religious_decor"
+              },
+              {
+                "name": "Religious Figures",
+                "url": "https://www.kapruka.com/online/pirikara/price/religious_figures"
+              },
+              {
+                "name": "Religious Gifts And Offerings",
+                "url": "https://www.kapruka.com/online/pirikara/price/religious_gifts_and_offerings"
+              },
+              {
+                "name": "Worship Items",
+                "url": "https://www.kapruka.com/online/pirikara/price/worship_items"
+              }
+            ]
+          },
+          {
+            "name": "Childrens",
+            "url": "https://www.kapruka.com/online/childrens",
+            "children": [
+              {
+                "name": "Arts And Crafts Supplies",
+                "url": "https://www.kapruka.com/online/childrens/price/arts_and_crafts_supplies"
+              },
+              {
+                "name": "Bags",
+                "url": "https://www.kapruka.com/online/childrens/price/bags"
+              },
+              {
+                "name": "Book List",
+                "url": "https://www.kapruka.com/online/childrens/price/book_list"
+              },
+              {
+                "name": "Educational Activity Tools",
+                "url": "https://www.kapruka.com/online/childrens/price/educational_activity_tools"
+              },
+              {
+                "name": "Kids Stationary Gift Set",
+                "url": "https://www.kapruka.com/online/childrens/price/kids_stationary_gift_set"
+              },
+              {
+                "name": "School Essentials",
+                "url": "https://www.kapruka.com/online/childrens/price/school_essentials"
+              },
+              {
+                "name": "Stationary",
+                "url": "https://www.kapruka.com/online/childrens/price/stationary"
+              },
+              {
+                "name": "Whiteboard and Blackboard",
+                "url": "https://www.kapruka.com/online/childrens/price/whiteboard_and_blackboard"
+              },
+              {
+                "name": "Collectibles",
+                "url": "https://www.kapruka.com/online/childrens/price/collectibles"
+              },
+              {
+                "name": "Gift Stationery",
+                "url": "https://www.kapruka.com/online/childrens/price/gift_stationery"
+              }
+            ]
+          },
+          {
+            "name": "Schoolpride",
+            "url": "https://www.kapruka.com/online/schoolpride",
+            "children": [
+              {
+                "name": "Ananda College",
+                "url": "https://www.kapruka.com/online/schoolpride/price/ananda_college"
+              },
+              {
+                "name": "General Merchandise",
+                "url": "https://www.kapruka.com/online/schoolpride/price/general_merchandise"
+              },
+              {
+                "name": "Lyceum",
+                "url": "https://www.kapruka.com/online/schoolpride/price/lyceum"
+              },
+              {
+                "name": "Nalanda College",
+                "url": "https://www.kapruka.com/online/schoolpride/price/nalanda_college"
+              },
+              {
+                "name": "Royal College",
+                "url": "https://www.kapruka.com/online/schoolpride/price/royal_college"
+              },
+              {
+                "name": "Stafford International",
+                "url": "https://www.kapruka.com/online/schoolpride/price/stafford_international"
+              },
+              {
+                "name": "Trinity College",
+                "url": "https://www.kapruka.com/online/schoolpride/price/trinity_college"
+              },
+              {
+                "name": "Visakha",
+                "url": "https://www.kapruka.com/online/schoolpride/price/visakha"
+              }
+            ]
+          },
+          {
+            "name": "Softtoy",
+            "url": "https://www.kapruka.com/online/softtoy",
+            "children": [
+              {
+                "name": "Cartoon Characters",
+                "url": "https://www.kapruka.com/online/softtoy/price/cartoon_characters"
+              },
+              {
+                "name": "Dolls",
+                "url": "https://www.kapruka.com/online/softtoy/price/dolls"
+              },
+              {
+                "name": "Fantasy Creatures",
+                "url": "https://www.kapruka.com/online/softtoy/price/fantasy_creatures"
+              },
+              {
+                "name": "Plush Animals",
+                "url": "https://www.kapruka.com/online/softtoy/price/plush_animals"
+              },
+              {
+                "name": "Plush Pillows",
+                "url": "https://www.kapruka.com/online/softtoy/price/plush_pillows"
+              },
+              {
+                "name": "Teddy Bunch",
+                "url": "https://www.kapruka.com/online/softtoy/price/teddy_bunch"
+              }
+            ]
+          },
+          {
+            "name": "Sports",
+            "url": "https://www.kapruka.com/online/sports",
+            "children": [
+              {
+                "name": "Adventure",
+                "url": "https://www.kapruka.com/online/sports/price/adventure"
+              },
+              {
+                "name": "Board Games",
+                "url": "https://www.kapruka.com/online/sports/price/board_games"
+              },
+              {
+                "name": "Fitness Equipments",
+                "url": "https://www.kapruka.com/online/sports/price/fitness_equipments"
+              },
+              {
+                "name": "Individual Sports",
+                "url": "https://www.kapruka.com/online/sports/price/individual_sports"
+              },
+              {
+                "name": "Martial Arts",
+                "url": "https://www.kapruka.com/online/sports/price/martial_arts"
+              },
+              {
+                "name": "Team Sports",
+                "url": "https://www.kapruka.com/online/sports/price/team_sports"
+              },
+              {
+                "name": "Water Sports",
+                "url": "https://www.kapruka.com/online/sports/price/water_sports"
+              }
+            ]
+          },
+          {
+            "name": "Vegetables",
+            "url": "https://www.kapruka.com/online/vegetables",
+            "children": [
+              {
+                "name": "Cut Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/cut_vegetables"
+              },
+              {
+                "name": "Dehydrated Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/dehydrated_vegetables"
+              },
+              {
+                "name": "Exotic Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/exotic_vegetables"
+              },
+              {
+                "name": "Fresh Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/fresh_vegetables"
+              },
+              {
+                "name": "Herbs",
+                "url": "https://www.kapruka.com/online/vegetables/price/herbs"
+              },
+              {
+                "name": "Leafy Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/leafy_vegetables"
+              },
+              {
+                "name": "Organic Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/organic_vegetables"
+              },
+              {
+                "name": "Packaged Vegetables",
+                "url": "https://www.kapruka.com/online/vegetables/price/packaged_vegetables"
+              }
+            ]
+          },
+          {
+            "name": "Adult Products",
+            "url": "https://www.kapruka.com/online/intimate_essentials",
+            "children": [
+              {
+                "name": "Vibrators",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/vibrators"
+              },
+              {
+                "name": "Dildos",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/dildos"
+              },
+              {
+                "name": "Male Pleasure Toys",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/male_pleasure_toys"
+              },
+              {
+                "name": "Anal Toys",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/anal_toys"
+              },
+              {
+                "name": "BDSM and Kink",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/bdsm_and_kink"
+              },
+              {
+                "name": "Fetish",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/fetish"
+              },
+              {
+                "name": "Erotic Accessories",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/erotic_accessories"
+              },
+              {
+                "name": "Essentials and Gifts",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/essentials_and_gifts"
+              },
+              {
+                "name": "Intimate Apparel and Accessories",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/intimate_apparel_and_accessories"
+              },
+              {
+                "name": "Maintenance and Care",
+                "url": "https://www.kapruka.com/online/intimate_essentials/price/maintenance_and_care"
+              }
+            ]
+          },
+          {
+            "name": "thaipongle",
+            "url": "https://www.kapruka.com/online/thaipongle"
+          },
+          {
+            "name": "teachersday",
+            "url": "https://www.kapruka.com/online/teachersday"
+          },
+          {
+            "name": "samedaydelivery",
+            "url": "https://www.kapruka.com/online/samedaydelivery"
+          },
+          {
+            "name": "bestsellers",
+            "url": "https://www.kapruka.com/online/bestsellers"
+          },
+          {
+            "name": "diwali",
+            "url": "https://www.kapruka.com/online/diwali"
+          },
+          {
+            "name": "newadditions",
+            "url": "https://www.kapruka.com/online/newadditions"
+          },
+          {
+            "name": "graduation",
+            "url": "https://www.kapruka.com/online/graduation"
+          },
+          {
+            "name": "valentine",
+            "url": "https://www.kapruka.com/online/valentine"
+          },
+          {
+            "name": "newyear_january",
+            "url": "https://www.kapruka.com/online/newyear_january"
+          },
+          {
+            "name": "fathersday",
+            "url": "https://www.kapruka.com/online/fathersday"
+          },
+          {
+            "name": "childrensday",
+            "url": "https://www.kapruka.com/online/childrensday"
+          },
+          {
+            "name": "christmas",
+            "url": "https://www.kapruka.com/online/christmas"
+          },
+          {
+            "name": "anniversary",
+            "url": "https://www.kapruka.com/online/anniversary"
+          },
+          {
+            "name": "birthday",
+            "url": "https://www.kapruka.com/online/birthday",
+            "children": [
+              {
+                "name": "Men`s",
+                "url": "https://www.kapruka.com/online/birthday/price/men`s"
+              },
+              {
+                "name": "Women`s",
+                "url": "https://www.kapruka.com/online/birthday/price/women`s"
+              }
+            ]
+          },
+          {
+            "name": "bridetobe",
+            "url": "https://www.kapruka.com/online/bridetobe"
+          },
+          {
+            "name": "corporate",
+            "url": "https://www.kapruka.com/online/corporate"
+          },
+          {
+            "name": "lover",
+            "url": "https://www.kapruka.com/online/lover"
+          },
+          {
+            "name": "momtobe",
+            "url": "https://www.kapruka.com/online/momtobe"
+          },
+          {
+            "name": "mother",
+            "url": "https://www.kapruka.com/online/mother"
+          },
+          {
+            "name": "sympathies",
+            "url": "https://www.kapruka.com/online/sympathies"
+          },
+          {
+            "name": "uniquegifts",
+            "url": "https://www.kapruka.com/online/uniquegifts"
+          },
+          {
+            "name": "wedding",
+            "url": "https://www.kapruka.com/online/wedding"
+          },
+          {
+            "name": "womenday",
+            "url": "https://www.kapruka.com/online/womenday"
+          },
+          {
+            "name": "youandme",
+            "url": "https://www.kapruka.com/online/youandme"
+          },
+          {
+            "name": "household",
+            "url": "https://www.kapruka.com/online/household"
+          },
+          {
+            "name": "ornaments",
+            "url": "https://www.kapruka.com/online/ornaments"
+          },
+          {
+            "name": "promotions",
+            "url": "https://www.kapruka.com/online/promotions"
+          },
+          {
+            "name": "cakes",
+            "url": "https://www.kapruka.com/online/cakes",
+            "children": [
+              {
+                "name": "Kapruka Cakes",
+                "url": "https://www.kapruka.com/online/cakes/price/kapruka_cakes"
+              },
+              {
+                "name": "Java",
+                "url": "https://www.kapruka.com/online/cakes/price/java"
+              },
+              {
+                "name": "Divine",
+                "url": "https://www.kapruka.com/online/cakes/price/divine"
+              },
+              {
+                "name": "Gerard Mendis Chocolatier",
+                "url": "https://www.kapruka.com/online/cakes/price/gerard_mendis_chocolatier"
+              },
+              {
+                "name": "Bread Talk",
+                "url": "https://www.kapruka.com/online/cakes/price/bread_talk"
+              },
+              {
+                "name": "T-lounge By Dilmah",
+                "url": "https://www.kapruka.com/online/cakes/price/t-lounge_by_dilmah"
+              },
+              {
+                "name": "Colombo Hilton",
+                "url": "https://www.kapruka.com/online/cakes/price/colombo_hilton"
+              },
+              {
+                "name": "Cinnamon Grand",
+                "url": "https://www.kapruka.com/online/cakes/price/cinnamon_grand"
+              },
+              {
+                "name": "Kingsbury",
+                "url": "https://www.kapruka.com/online/cakes/price/kingsbury"
+              },
+              {
+                "name": "Cinnamon Lakeside",
+                "url": "https://www.kapruka.com/online/cakes/price/cinnamon_lakeside"
+              },
+              {
+                "name": "Green Cabin",
+                "url": "https://www.kapruka.com/online/cakes/price/green_cabin"
+              },
+              {
+                "name": "Topaz Kandy",
+                "url": "https://www.kapruka.com/online/cakes/price/topaz_kandy"
+              },
+              {
+                "name": "Sponge",
+                "url": "https://www.kapruka.com/online/cakes/price/sponge"
+              },
+              {
+                "name": "Nh Collection Colombo",
+                "url": "https://www.kapruka.com/online/cakes/price/nh_collection_colombo"
+              },
+              {
+                "name": "Mahaweli Reach Kandy",
+                "url": "https://www.kapruka.com/online/cakes/price/mahaweli_reach_kandy"
+              },
+              {
+                "name": "Galadari",
+                "url": "https://www.kapruka.com/online/cakes/price/galadari"
+              },
+              {
+                "name": "Ramada",
+                "url": "https://www.kapruka.com/online/cakes/price/ramada"
+              },
+              {
+                "name": "Waters Edge",
+                "url": "https://www.kapruka.com/online/cakes/price/waters_edge"
+              },
+              {
+                "name": "Shangri-la",
+                "url": "https://www.kapruka.com/online/cakes/price/shangri-la"
+              },
+              {
+                "name": "Caravan Fresh",
+                "url": "https://www.kapruka.com/online/cakes/price/caravan_fresh"
+              },
+              {
+                "name": "Courtyard By Marriott",
+                "url": "https://www.kapruka.com/online/cakes/price/courtyard_by_marriott"
+              },
+              {
+                "name": "Customized Cakes",
+                "url": "https://www.kapruka.com/online/cakes/price/customized_cakes"
+              },
+              {
+                "name": "Amari Colombo",
+                "url": "https://www.kapruka.com/online/cakes/price/amari_colombo"
+              },
+              {
+                "name": "Mount Lavinia Hotel",
+                "url": "https://www.kapruka.com/online/cakes/price/mount_lavinia_hotel"
+              },
+              {
+                "name": "Kandy Myst by Cinnamon",
+                "url": "https://www.kapruka.com/online/cakes/price/kandy_myst_by_cinnamon"
+              },
+              {
+                "name": "Earl`s Regent Hotel",
+                "url": "https://www.kapruka.com/online/cakes/price/earl`s_regent_hotel"
+              }
+            ]
+          },
+          {
+            "name": "flowers",
+            "url": "https://www.kapruka.com/online/flowers",
+            "children": [
+              {
+                "name": "Shirohana",
+                "url": "https://www.kapruka.com/online/flowers/price/shirohana"
+              },
+              {
+                "name": "Plants",
+                "url": "https://www.kapruka.com/online/flowers/price/plants"
+              },
+              {
+                "name": "Flower Bouquets",
+                "url": "https://www.kapruka.com/online/flowers/price/flower_bouquets"
+              },
+              {
+                "name": "Love And Romance",
+                "url": "https://www.kapruka.com/online/flowers/price/love_and_romance"
+              },
+              {
+                "name": "Birthday Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/birthday_flowers"
+              },
+              {
+                "name": "Anniversary Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/anniversary_flowers"
+              },
+              {
+                "name": "Just",
+                "url": "https://www.kapruka.com/online/flowers/price/just"
+              },
+              {
+                "name": "Congratulation Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/congratulation_flowers"
+              },
+              {
+                "name": "Wedding Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/wedding_flowers"
+              },
+              {
+                "name": "Sympathy",
+                "url": "https://www.kapruka.com/online/flowers/price/sympathy"
+              },
+              {
+                "name": "Thank You",
+                "url": "https://www.kapruka.com/online/flowers/price/thank_you"
+              },
+              {
+                "name": "Getwell Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/getwell_flowers"
+              },
+              {
+                "name": "Newborn Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/newborn_flowers"
+              },
+              {
+                "name": "Exotic Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/exotic_flowers"
+              },
+              {
+                "name": "Custom Flowers",
+                "url": "https://www.kapruka.com/online/flowers/price/custom_flowers"
+              },
+              {
+                "name": "Wholesale",
+                "url": "https://www.kapruka.com/online/flowers/price/wholesale"
+              }
+            ]
+          },
+          {
+            "name": "Personalized Gifts",
+            "url": "https://www.kapruka.com/online/personalized_gifts",
+            "children": [
+              {
+                "name": "Personalized Drinkware",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_drinkware"
+              },
+              {
+                "name": "Personalized Apparel",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_apparel"
+              },
+              {
+                "name": "Personalized Accessories",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_accessories"
+              },
+              {
+                "name": "Personalized Home and Living",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_home_and_living"
+              },
+              {
+                "name": "Personalized Stationery",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_stationery"
+              },
+              {
+                "name": "Personalized Jewelry",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_jewelry"
+              },
+              {
+                "name": "Personalized Chocolates",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_chocolates"
+              },
+              {
+                "name": "Personalized Gift Boxes",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_gift_boxes"
+              },
+              {
+                "name": "Personalized Hampers",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_hampers"
+              },
+              {
+                "name": "Personalized Message in a Bottle",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_message_in_a_bottle"
+              },
+              {
+                "name": "Personalized Greeting Cards",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_greeting_cards"
+              },
+              {
+                "name": "Personalized Tech Gifts",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_tech_gifts"
+              },
+              {
+                "name": "Personalized Figurines",
+                "url": "https://www.kapruka.com/online/personalized_gifts/price/personalized_figurines"
+              }
+            ]
+          },
+          {
+            "name": "halloween",
+            "url": "https://www.kapruka.com/online/halloween"
+          },
+          {
+            "name": "Services",
+            "url": "https://www.kapruka.com/online/services",
+            "children": [
+              {
+                "name": "Photography",
+                "url": "https://www.kapruka.com/online/services/price/photography"
+              },
+              {
+                "name": "Home and Lifestyle Services",
+                "url": "https://www.kapruka.com/online/services/price/home_and_lifestyle_services"
+              },
+              {
+                "name": "Health and Wellness Services",
+                "url": "https://www.kapruka.com/online/services/price/health_and_wellness_services"
+              },
+              {
+                "name": "Educational and Tutoring Services",
+                "url": "https://www.kapruka.com/online/services/price/educational_and_tutoring_services"
+              },
+              {
+                "name": "Automotive Services",
+                "url": "https://www.kapruka.com/online/services/price/automotive_services"
+              },
+              {
+                "name": "Event and Party Services",
+                "url": "https://www.kapruka.com/online/services/price/event_and_party_services"
+              },
+              {
+                "name": "Courier and Logistics",
+                "url": "https://www.kapruka.com/online/services/price/courier_and_logistics"
+              },
+              {
+                "name": "Beauty and Grooming Services",
+                "url": "https://www.kapruka.com/online/services/price/beauty_and_grooming_services"
+              },
+              {
+                "name": "Business and Professional Services",
+                "url": "https://www.kapruka.com/online/services/price/business_and_professional_services"
+              },
+              {
+                "name": "Travel and Transport Services",
+                "url": "https://www.kapruka.com/online/services/price/travel_and_transport_services"
+              },
+              {
+                "name": "Pet Services",
+                "url": "https://www.kapruka.com/online/services/price/pet_services"
+              },
+              {
+                "name": "Legal and Doc",
+                "url": "https://www.kapruka.com/online/services/price/legal_and_doc"
+              },
+              {
+                "name": "Tech and Digital Services",
+                "url": "https://www.kapruka.com/online/services/price/tech_and_digital_services"
+              },
+              {
+                "name": "Learning and Personal Growth",
+                "url": "https://www.kapruka.com/online/services/price/learning_and_personal_growth"
+              },
+              {
+                "name": "Cultural and Religious Services",
+                "url": "https://www.kapruka.com/online/services/price/cultural_and_religious_services"
+              },
+              {
+                "name": "Astrology",
+                "url": "https://www.kapruka.com/online/services/price/astrology"
+              },
+              {
+                "name": "Donation",
+                "url": "https://www.kapruka.com/online/services/price/donation"
+              },
+              {
+                "name": "Newspaper Delivery",
+                "url": "https://www.kapruka.com/online/services/price/newspaper_delivery"
+              }
+            ]
+          },
+          {
+            "name": "Food",
+            "url": "https://www.kapruka.com/online/food"
+          }
+        ]
+      }
+    },
+    "search_cake": {
+      "params": {
+        "q": "birthday cake",
+        "limit": 3
+      },
+      "isError": false,
+      "parsed": "No products found for 'birthday cake'."
+    },
+    "search_saree": {
+      "params": {
+        "q": "saree",
+        "limit": 3
+      },
+      "isError": false,
+      "parsed": {
+        "results": [
+          {
+            "id": "GIFTSET00572",
+            "name": "Radiant Diya Saree Gift Box With Saree, Bangles, Earrings, Artif",
+            "summary": "specialGifts - Giftset, Giftsetsforher, Birthday giftset Make Her Birthday Sparkle With The Radiant Diya Saree Gift Box, Available At Kapruka In Sri Lanka. This Beautifully Arranged Set Is Full Of ...",
+            "price": {
+              "amount": 19000,
+              "currency": "LKR"
+            },
+            "compare_at_price": null,
+            "in_stock": true,
+            "stock_level": "low",
+            "image_url": "https://static2.kapruka.com/product-image/width=330,quality=93,f=auto/shops/specialGifts/productImages/1759924109207_ma333.jpg",
+            "category": {
+              "id": "cat_general",
+              "name": "General",
+              "slug": "general"
+            },
+            "rating": null,
+            "ships_internationally": true,
+            "url": "https://www.kapruka.com/buyonline/radiant-diya-saree-gift-box-wi/kid/giftset00572"
+          }
+        ],
+        "next_cursor": "eyJ1IjoiTXc9PSIsInAiOjJ9",
+        "applied_filters": {
+          "q": "saree",
+          "limit": 3,
+          "in_stock_only": true
+        }
+      }
+    },
+    "search_watch": {
+      "params": {
+        "q": "watch",
+        "limit": 3
+      },
+      "isError": false,
+      "parsed": "No products found for 'watch'."
+    },
+    "cities_kandy": {
+      "params": {
+        "query": "Kandy",
+        "limit": 5
+      },
+      "isError": false,
+      "parsed": {
+        "cities": [
+          {
+            "name": "Kandy",
+            "aliases": [
+              "galagedara"
+            ]
+          }
+        ],
+        "total_matched": 1,
+        "showing": 1
+      }
+    }
+  }
+}

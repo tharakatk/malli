@@ -1,0 +1,256 @@
+﻿{
+  "probedAt": "2026-06-10T06:24:23.829Z",
+  "samples": {
+    "get_product_saree": {
+      "params": {
+        "product_id": "GIFTSET00572"
+      },
+      "isError": false,
+      "parsed": {
+        "id": "giftset00572",
+        "name": "Radiant Diya Saree Gift Box with Saree, Bangles, Earrings, Artificial Garlands",
+        "description": "Make her birthday sparkle with the Radiant Diya Saree Gift Box, available at Kapruka in Sri Lanka. This beautifully arranged set is full of tradition and festive joy, perfect for a special lady. Inside the red gift box, you`ll discover:       Traditional Saree : Elegantly woven with golden zari borders and motifs, symbolizing purity and grace.    Red and Gold Lac Bangles : Shimmering bangles that add divine beauty to any festive outfit.    Antique Gold Jhumka Earrings : Intricately designed temple-style earrings, ideal for festive wear.    Artificial Jasmine and Arali Hair Garland : A symbol of auspiciousness and feminine charm.    Festive Garland : Artistically crafted to enhance her attire and bring color to the celebration.      Each piece reflects love, light, and heritage. Perfect for gifting to your wife, sister, mother, or friend, making her heart glow with joy.     Note: The color and design of the saree and jewelry may vary depending on availability.",
+        "description_format": "plain",
+        "summary": "Make her birthday sparkle with the Radiant Diya Saree Gift Box, available at Kapruka in Sri Lanka. This beautifully arranged set is full of tradition and festive joy, perfect for a special lady. In...",
+        "price": {
+          "amount": 19000,
+          "currency": "LKR"
+        },
+        "compare_at_price": null,
+        "in_stock": true,
+        "stock_level": "low",
+        "category": {
+          "id": "cat_giftset",
+          "name": "giftset",
+          "slug": "giftset",
+          "path": "giftset"
+        },
+        "variants": [
+          {
+            "id": "giftset00572_default",
+            "name": "Default",
+            "sku": "giftset00572",
+            "price": {
+              "amount": 19000,
+              "currency": "LKR"
+            },
+            "in_stock": true,
+            "stock_level": "low",
+            "attributes": {
+              "weight": "0"
+            }
+          }
+        ],
+        "images": [
+          "https://www.kapruka.com/shops/specialGifts/productImages/1759924109207_ma333.jpg",
+          "https://www.kapruka.com/shops/specialGifts/additionalImages/giftset00572_2.jpg"
+        ],
+        "attributes": {
+          "type": "specialGifts",
+          "subtype": "giftset",
+          "weight": "0",
+          "vendor": "Kapruka"
+        },
+        "shipping": {
+          "ships_from": "LK",
+          "ships_internationally": true,
+          "restricted_countries": []
+        },
+        "rating": null,
+        "url": "https://www.kapruka.com/buyonline/radiant-diya-saree-gift-box-wi/kid/giftset00572"
+      }
+    },
+    "check_delivery_kandy": {
+      "params": {
+        "city": "Kandy",
+        "delivery_date": "2026-06-20",
+        "product_id": "GIFTSET00572"
+      },
+      "isError": false,
+      "parsed": {
+        "city": "Kandy",
+        "now": "2026-06-10T11:54:28+05:30",
+        "checked_date": "2026-06-20",
+        "available": true,
+        "rate": 1075,
+        "currency": "LKR",
+        "perishable_warning": null
+      }
+    },
+    "search_cake": {
+      "params": {
+        "q": "cake",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": "No products found for 'cake'."
+    },
+    "search_flowers": {
+      "params": {
+        "q": "flowers",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": "No products found for 'flowers'."
+    },
+    "search_chocolate": {
+      "params": {
+        "q": "chocolate",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": {
+        "results": [
+          {
+            "id": "EF_PC_CHOC0V571POD00076",
+            "name": "Glitter Hearts Chocolate Box",
+            "summary": "specialGifts - Chocolate, Valentine, Kpc, Kpcondemand, Chocolates Chocolates The Glitter Hearts Chocolate Box Is A Delightful Treat Filled With Barry Callebaut Glitter Heart Chocolates, Perfect For...",
+            "price": {
+              "amount": 3500,
+              "currency": "LKR"
+            },
+            "compare_at_price": null,
+            "in_stock": true,
+            "stock_level": "low",
+            "image_url": "https://static2.kapruka.com/product-image/width=330,quality=93,f=auto/https://partnercentral.kapruka.com/kapruka-pc/assets/images/product/pc00334/choc0v571p00076/choc0v571p00076_1.jpg",
+            "category": {
+              "id": "cat_general",
+              "name": "General",
+              "slug": "general"
+            },
+            "rating": null,
+            "ships_internationally": true,
+            "url": "https://www.kapruka.com/buyonline/glitter-hearts-chocolate-box/kid/ef_pc_choc0v571pod00076"
+          }
+        ],
+        "next_cursor": "eyJ1IjoiTWc9PSIsInAiOjJ9",
+        "applied_filters": {
+          "q": "chocolate",
+          "limit": 2,
+          "in_stock_only": true
+        }
+      }
+    },
+    "search_perfume": {
+      "params": {
+        "q": "perfume",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": {
+        "results": [
+          {
+            "id": "EF_PC_PERF0V1385P00024",
+            "name": "Denver Imperial -165ml - None - Men`s Perfumes",
+            "summary": "specialGifts - Kpc, Perfumes/fragrances, Men`sperfumes, Eaudeperfume PERFUMES/FRAGRANCES Denver Imperial Eau De Perfume Offers A High-end Fragrance Experience To Boost Your Confidence Every Day. Pe...",
+            "price": {
+              "amount": 1350,
+              "currency": "LKR"
+            },
+            "compare_at_price": null,
+            "in_stock": true,
+            "stock_level": "low",
+            "image_url": "https://static2.kapruka.com/product-image/width=330,quality=93,f=auto/https://partnercentral.kapruka.com/kapruka-pc/assets/images/product/pc00500/perf0v1385p00024/perf0v1385p00024_1.jpg",
+            "category": {
+              "id": "cat_general",
+              "name": "General",
+              "slug": "general"
+            },
+            "rating": null,
+            "ships_internationally": true,
+            "url": "https://www.kapruka.com/buyonline/denver-imperial-165ml-none-men/kid/ef_pc_perf0v1385p00024"
+          },
+          {
+            "id": "EF_PC_PERF0V1385P00013",
+            "name": "Evangeline COCO Eau De Cologne 100ml - Macks Marketing Pvt Ltd -",
+            "summary": "specialGifts - Kpc, Perfumes/fragrances, Women`sperfumes, Eaudecologne PERFUMES/FRAGRANCES Evangelinen#160;bloom Seriesn#160;crystaln#160;eau De Cologne Opens With The Smell Of Sweet Namp; Fruity N...",
+            "price": {
+              "amount": 1290,
+              "currency": "LKR"
+            },
+            "compare_at_price": null,
+            "in_stock": true,
+            "stock_level": "low",
+            "image_url": "https://static2.kapruka.com/product-image/width=330,quality=93,f=auto/https://partnercentral.kapruka.com/kapruka-pc/assets/images/product/pc00500/perf0v1385p00013/perf0v1385p00013_1.jpg",
+            "category": {
+              "id": "cat_general",
+              "name": "General",
+              "slug": "general"
+            },
+            "rating": null,
+            "ships_internationally": true,
+            "url": "https://www.kapruka.com/buyonline/evangeline-coco-eau-de-cologne/kid/ef_pc_perf0v1385p00013"
+          }
+        ],
+        "next_cursor": "eyJ1IjoiTWc9PSIsInAiOjJ9",
+        "applied_filters": {
+          "q": "perfume",
+          "limit": 2,
+          "in_stock_only": true
+        }
+      }
+    },
+    "search_shirt": {
+      "params": {
+        "q": "shirt",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": {
+        "results": [
+          {
+            "id": "EF_PC_CLOT0V2699POD02487FD",
+            "name": "Nush Mennapos;s Linen Shirt",
+            "summary": "specialGifts - Kpc, Kpcondemand, Clothing, Mensclothing, Shirts CLOTHING - Brand : Tie Premium Clothing. Tags : ECON_RATE, KPC, KPC ON DEMAND, CLOTHING, MENS CLOTHING, SHIRTS.",
+            "price": {
+              "amount": 2500,
+              "currency": "LKR"
+            },
+            "compare_at_price": null,
+            "in_stock": true,
+            "stock_level": "low",
+            "image_url": "https://cdn.shopify.com/s/files/1/0776/9486/1604/files/IMG_2595.jpg?v=1774972352&width=330",
+            "category": {
+              "id": "cat_general",
+              "name": "General",
+              "slug": "general"
+            },
+            "rating": null,
+            "ships_internationally": true,
+            "url": "https://www.kapruka.com/buyonline/nush-mennapos-s-linen-shirt/kid/ef_pc_clot0v2699pod02487fd"
+          }
+        ],
+        "next_cursor": "eyJ1IjoiTWc9PSIsInAiOjJ9",
+        "applied_filters": {
+          "q": "shirt",
+          "limit": 2,
+          "in_stock_only": true
+        }
+      }
+    },
+    "search_jewellery": {
+      "params": {
+        "q": "jewellery",
+        "limit": 2
+      },
+      "isError": false,
+      "parsed": "No products found for 'jewellery'."
+    },
+    "check_delivery_poya": {
+      "params": {
+        "city": "Colombo 03",
+        "delivery_date": "2026-06-29"
+      },
+      "isError": false,
+      "parsed": {
+        "city": "Colombo 03",
+        "now": "2026-06-10T11:54:43+05:30",
+        "checked_date": "2026-06-29",
+        "available": true,
+        "rate": 300,
+        "currency": "LKR",
+        "perishable_warning": null
+      }
+    }
+  }
+}
