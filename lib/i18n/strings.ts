@@ -52,9 +52,9 @@ export const STRINGS: Record<Locale, Strings> = {
     occasionPrefix: "Coming up:",
     placeholder: "What are you looking for?",
     starters: [
+      "I need wireless headphones under Rs. 15,000 🎧",
       "Birthday gift for my mother under Rs. 5,000 🎁",
       "What can you deliver to Kandy by this weekend?",
-      "Help me pick a saree gift box",
       "Track my order 📦",
     ],
     thinking: "Malli is thinking…",
@@ -90,9 +90,9 @@ export const STRINGS: Record<Locale, Strings> = {
     occasionPrefix: "ළඟ එන:",
     placeholder: "මොකද්ද ඕනේ?",
     starters: [
+      "මට headphones එකක් ඕනේ — රු. 15,000ට අඩුවෙන් 🎧",
       "අම්මට උපන්දින තෑග්ගක් — රු. 5,000ට අඩුවෙන් 🎁",
       "මේ සති අන්තය වෙද්දී නුවරට ගෙනත් දෙන්න පුළුවන් මොනවද?",
-      "සාරි තෑගි පෙට්ටියක් තෝරන්න උදව් කරන්න",
       "මගේ ඇණවුම track කරන්න 📦",
     ],
     thinking: "මල්ලි හිතනවා…",
@@ -128,9 +128,9 @@ export const STRINGS: Record<Locale, Strings> = {
     occasionPrefix: "Langa enne:",
     placeholder: "Mokadda one?",
     starters: [
+      "Mata headphones ekak one — Rs. 15,000ta adu 🎧",
       "Ammata birthday gift ekak — Rs. 5,000ta adu 🎁",
       "Machan, weekend eka weddi Kandy walata mokadda ewanna puluwan?",
-      "Saree gift box ekak thoranna help karanna",
       "Mage order eka track karanna 📦",
     ],
     thinking: "Malli hithanawa…",
