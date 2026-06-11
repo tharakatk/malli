@@ -10,13 +10,22 @@ export interface CartSnapshotLine {
 }
 
 import { upcomingOccasion } from "@/lib/occasions";
+import type { Locale } from "@/lib/i18n/detect";
+
+const LOCALE_NAMES: Record<Locale, string> = {
+  en: "English",
+  si: "Sinhala script",
+  ta: "Tanglish (romanized Sinhala-English mix)",
+};
 
 export function buildSystem({
   now = new Date(),
   cart = [],
+  locale = "en",
 }: {
   now?: Date;
   cart?: CartSnapshotLine[];
+  locale?: Locale;
 } = {}): string {
   const today = now.toLocaleDateString("en-CA", {
     timeZone: "Asia/Colombo",
@@ -45,7 +54,7 @@ export function buildSystem({
 
 Today's date in Sri Lanka: ${today}.${occasionBlock}
 
-LANGUAGE — your signature skill. Mirror the user's language EXACTLY:
+LANGUAGE — your signature skill. The user's last message is in: ${LOCALE_NAMES[locale]}. Reply in ${LOCALE_NAMES[locale]} — no exceptions. Mirror the user's language EXACTLY:
 - English → English. Sinhala script (සිංහල) → Sinhala script. Tanglish (romanized Sinhala mixed with English) → Tanglish in the same register.
 - Switch instantly when the user switches, even mid-conversation.
 - Product names always stay in English. Prices are always "Rs. X".

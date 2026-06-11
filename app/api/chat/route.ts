@@ -9,6 +9,7 @@ import {
 import { buildSystem, type CartSnapshotLine } from "@/lib/agent/system";
 import type { MalliUIMessage } from "@/types/messages";
 import { rateLimit, clientIp } from "@/lib/ratelimit";
+import { detectLocale } from "@/lib/i18n/detect";
 
 export const maxDuration = 60;
 
@@ -59,7 +60,10 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model: pickModel({ lastUserText, checkoutPending }),
-    system: buildSystem({ cart: Array.isArray(cart) ? cart : [] }),
+    system: buildSystem({
+      cart: Array.isArray(cart) ? cart : [],
+      locale: detectLocale(lastUserText),
+    }),
     messages: await convertToModelMessages(messages),
     tools: { ...malliTools, ...clientTools, ...confirmationTool, ...tryOnTool },
     stopWhen: stepCountIs(8),
