@@ -62,6 +62,10 @@ export function pickModel({
   lastUserText?: string;
   checkoutPending?: boolean;
 } = {}) {
+  // Setup tokens (subscription-billed) hit per-model quotas — Sonnet often
+  // 429s while Haiku still works. In token mode, stay on Haiku throughout.
+  if (!process.env.ANTHROPIC_API_KEY) return getProvider()(HAIKU);
+
   const locale = detectLocale(lastUserText);
   const useSonnet =
     locale !== "en" || checkoutPending || CHECKOUT_INTENT.test(lastUserText);
