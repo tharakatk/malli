@@ -1,7 +1,7 @@
 # Malli මල්ලි — Kapruka Agent Challenge Submission
 
 **Applicant:** Tharaka Thilanka Kulasinghe · **Applicant No:** ZTBKB
-**Live demo:** https://malli-tharakatks-projects.vercel.app
+**Live demo:** https://malli-five.vercel.app
 **Source:** https://github.com/tharakatk/malli
 
 ---

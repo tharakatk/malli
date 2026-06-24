@@ -87,6 +87,6 @@ Run each in **EN, සිංහල, and Tanglish**, on desktop + a real phone:
 
 ## Deployment
 
-Vercel: import the repo, set the three env vars, deploy. Point an external
-pinger (UptimeRobot et al., 5-min interval) at `/api/health` to keep the
-instance warm and caches primed.
+Live at **https://malli-five.vercel.app**. Vercel: import the repo, set the
+three env vars, deploy. Point an external pinger (UptimeRobot et al., 5-min
+interval) at `/api/health` to keep the instance warm and caches primed.
