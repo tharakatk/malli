@@ -7,13 +7,22 @@ const BASE = process.argv[2] ?? "https://malli-tharakatks-projects.vercel.app";
 const PRODUCT_IMG =
   "https://static2.kapruka.com/product-image/width=330,quality=93,f=auto/shops/specialGifts/productImages/1759924109207_ma333.jpg";
 
-console.log("fetching AI-generated test person…");
-const personRes = await fetch("https://thispersondoesnotexist.com", {
+console.log("fetching a real test portrait…");
+// Lorem Picsum — guaranteed-valid JPEG, no bot blocking.
+const PERSON_URL = "https://picsum.photos/seed/malliperson/512/768";
+let personB64 = "";
+let personMime = "image/jpeg";
+const personRes = await fetch(PERSON_URL, {
+  headers: { "user-agent": "Mozilla/5.0 malli-test" },
   signal: AbortSignal.timeout(20_000),
 });
-if (!personRes.ok) throw new Error(`person image fetch failed: ${personRes.status}`);
-const personB64 = Buffer.from(await personRes.arrayBuffer()).toString("base64");
-console.log(`   got ${Math.round(personB64.length / 1024)}KB`);
+console.log(`   fetch status ${personRes.status} (${personRes.headers.get("content-type")})`);
+if (personRes.ok) {
+  personMime = (personRes.headers.get("content-type") ?? "image/jpeg").split(";")[0];
+  personB64 = Buffer.from(await personRes.arrayBuffer()).toString("base64");
+}
+console.log(`   got ${Math.round(personB64.length / 1024)}KB (${personMime})`);
+if (personB64.length < 5_000) throw new Error("test image fetch failed");
 
 console.log("calling live /api/tryon (mode=tryon)…");
 const t0 = Date.now();
@@ -22,7 +31,7 @@ const res = await fetch(`${BASE}/api/tryon`, {
   headers: { "content-type": "application/json" },
   body: JSON.stringify({
     mode: "tryon",
-    personImage: `data:image/jpeg;base64,${personB64}`,
+    personImage: `data:${personMime};base64,${personB64}`,
     productImageUrl: PRODUCT_IMG,
     productName: "Radiant Diya Saree Gift Box (traditional saree)",
   }),
