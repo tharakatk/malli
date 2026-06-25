@@ -237,6 +237,20 @@ export function parseOrderCreated(text: string): OrderCreated | null {
   };
 }
 
+/** Tracking `amount` may be a string ("15500.00") or an object {value, currency}. */
+function parseAmount(raw: unknown): string | null {
+  if (typeof raw === "string") return raw;
+  if (raw && typeof raw === "object") {
+    const o = raw as Record<string, unknown>;
+    if (o.value != null) {
+      const n = Number(o.value);
+      const formatted = Number.isFinite(n) ? n.toLocaleString("en-LK") : String(o.value);
+      return `${o.currency ? `${o.currency} ` : "Rs. "}${formatted}`;
+    }
+  }
+  return null;
+}
+
 export function parseTracking(text: string): OrderTracking | null {
   const raw = tryJson(text) as Record<string, unknown> | null;
   if (!raw || typeof raw.order_number !== "string") return null;
@@ -250,9 +264,12 @@ export function parseTracking(text: string): OrderTracking | null {
     orderDate: typeof raw.order_date === "string" ? raw.order_date : null,
     deliveryDate:
       typeof raw.delivery_date === "string" ? raw.delivery_date : null,
-    amount: typeof raw.amount === "string" ? raw.amount : null,
+    amount: parseAmount(raw.amount),
     recipient: recipient
-      ? { name: String(recipient.name ?? ""), city: String(recipient.city ?? "") }
+      ? {
+          name: cleanText(String(recipient.name ?? "")),
+          city: cleanText(String(recipient.city ?? "")),
+        }
       : null,
     progress: progress.map((p) => {
       const pr = p as Record<string, unknown>;

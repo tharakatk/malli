@@ -210,19 +210,44 @@ export function ToolPart({
           <ErrorCard message="Couldn't find that order number." onRetry={() => send("Let me re-check that order number")} />
         );
       const t = out.tracking;
+      const delivered = /deliver/i.test(t.status);
       return (
-        <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 p-4 max-w-sm space-y-2">
-          <p className="font-semibold flex items-center gap-1.5">
-            <PackageCheck size={16} /> {t.orderNumber} — {t.statusDisplay}
-          </p>
-          <ol className="space-y-1">
-            {t.progress.map((p, i) => (
-              <li key={i} className="text-sm flex gap-2">
-                <span className="text-emerald-600">●</span>
-                <span className="flex-1">{p.step}</span>
-                <span className="text-xs text-zinc-400">{p.timestamp}</span>
-              </li>
-            ))}
+        <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 p-4 max-w-sm space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <p className="font-semibold flex items-center gap-1.5">
+              <PackageCheck size={16} /> {t.orderNumber}
+            </p>
+            <span
+              className={`text-xs font-medium rounded-full px-2.5 py-0.5 ${
+                delivered
+                  ? "bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300"
+                  : "bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300"
+              }`}
+            >
+              {t.statusDisplay}
+            </span>
+          </div>
+          {(t.deliveryDate || t.amount) && (
+            <div className="flex gap-4 text-xs text-zinc-500">
+              {t.deliveryDate && <span>🚚 {t.deliveryDate}</span>}
+              {t.amount && <span>💰 {t.amount}</span>}
+            </div>
+          )}
+          <ol className="space-y-2 relative border-l border-zinc-200 dark:border-zinc-800 ml-1.5 pl-4">
+            {t.progress.map((p, i) => {
+              const last = i === t.progress.length - 1;
+              return (
+                <li key={i} className="text-sm relative">
+                  <span
+                    className={`absolute -left-[1.32rem] top-1 w-2.5 h-2.5 rounded-full ${
+                      last ? "bg-emerald-500 ring-2 ring-emerald-200 dark:ring-emerald-900" : "bg-zinc-300 dark:bg-zinc-600"
+                    }`}
+                  />
+                  <span className={last ? "font-medium" : ""}>{p.step}</span>
+                  <span className="block text-xs text-zinc-400">{p.timestamp}</span>
+                </li>
+              );
+            })}
           </ol>
         </div>
       );

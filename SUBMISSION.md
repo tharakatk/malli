@@ -29,6 +29,7 @@ fashion, essentials) as the primary user, with gifting as one important mode.
 | "I broke up with my girlfriend and need to send flowers" | Reads the situation, has a take, then shops |
 | "show me sarees" → tap **Try it on** | Upload a photo (or make a virtual character) and see it fitted on you |
 | Add a few items → "checkout" | Full guest checkout → real Kapruka pay link |
+| "track my order VPAY827982BA" | Live order tracking — real delivery timeline, all the way to "Delivered" |
 
 ---
 
