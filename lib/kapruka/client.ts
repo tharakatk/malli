@@ -12,7 +12,10 @@ const TTL: Record<string, number> = {
   kapruka_get_product: 30 * MIN,
   kapruka_search_products: 10 * MIN,
   kapruka_check_delivery: 5 * MIN,
-  // create_order / track_order: never cached
+  // Short cache on tracking: keeps repeat demo taps instant and dodges the
+  // shared-IP rate limit, while staying fresh enough for real orders.
+  kapruka_track_order: 1 * MIN,
+  // create_order: never cached
 };
 
 const cache = new LRUCache<string, string>({ max: 500 });
