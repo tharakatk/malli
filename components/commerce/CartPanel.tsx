@@ -27,7 +27,7 @@ export function CartButton() {
           initial={{ scale: 0.4 }}
           animate={{ scale: 1 }}
           transition={{ type: "spring", stiffness: 500, damping: 18 }}
-          className="absolute -top-1.5 -right-1.5 min-w-5 h-5 rounded-full bg-emerald-600 text-white text-[11px] font-semibold flex items-center justify-center px-1"
+          className="absolute -top-1.5 -right-1.5 min-w-5 h-5 rounded-full bg-accent text-[#442a73] text-[11px] font-bold flex items-center justify-center px-1"
         >
           {count}
         </motion.span>
@@ -75,7 +75,7 @@ export function CartPanel({ onCheckout }: { onCheckout: () => void }) {
               </div>
               <div className="flex-1 min-w-0">
                 <p className="text-sm font-medium truncate">{l.name}</p>
-                <p className="text-sm text-emerald-700 dark:text-emerald-400">
+                <p className="text-sm text-brand dark:text-brand-soft">
                   {formatLKR(l.price)}
                 </p>
               </div>
@@ -114,7 +114,7 @@ export function CartPanel({ onCheckout }: { onCheckout: () => void }) {
                 setOpen(false);
                 onCheckout();
               }}
-              className="w-full rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 font-medium py-2.5"
+              className="w-full rounded-xl bg-brand text-white font-medium py-2.5"
             >
               {str.checkoutBtn}
             </button>

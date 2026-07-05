@@ -55,7 +55,7 @@ export function ProductDetail({ product }: { product: ProductFull }) {
       )}
       <div className="p-4 space-y-2">
         <h3 className="font-semibold leading-snug">{product.name}</h3>
-        <p className="text-lg font-bold text-emerald-700 dark:text-emerald-400">
+        <p className="text-lg font-bold text-brand dark:text-brand-soft">
           {formatLKR(product.price.amount)}
         </p>
         {product.description && (
@@ -83,7 +83,7 @@ export function ProductDetail({ product }: { product: ProductFull }) {
           <button
             onClick={handleAdd}
             disabled={!product.inStock}
-            className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-sm font-medium py-2.5 disabled:opacity-40 transition-transform active:scale-95"
+            className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand text-white text-sm font-medium py-2.5 disabled:opacity-40 transition-transform active:scale-95"
           >
             {justAdded ? <Check size={15} /> : <ShoppingBag size={15} />}
             {justAdded ? "Added to cart" : "Add to cart"}

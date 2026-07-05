@@ -193,7 +193,7 @@ export function ToolPart({
             href={o.checkoutUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-600 text-white font-medium py-2.5 text-sm"
+            className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-brand text-white font-medium py-2.5 text-sm"
           >
             {str.payBtn} <ExternalLink size={14} />
           </a>
@@ -274,9 +274,9 @@ export function ToolPart({
       return (
         <button
           onClick={() => useTryOnStore.getState().openFor(product)}
-          className="inline-flex items-center gap-2 rounded-xl border border-violet-300 dark:border-violet-800 bg-violet-50 dark:bg-violet-950/40 px-3 py-2 text-sm"
+          className="inline-flex items-center gap-2 rounded-xl border border-brand-soft/40 bg-brand/5 dark:bg-brand/20 px-3 py-2 text-sm"
         >
-          <Sparkles size={14} className="text-violet-500" />
+          <Sparkles size={14} className="text-brand dark:text-brand-soft" />
           Try it on — {product.name.length > 32 ? product.name.slice(0, 32) + "…" : product.name}
         </button>
       );

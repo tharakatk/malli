@@ -22,7 +22,7 @@ function AddButton({ product }: { product: ProductFull }) {
         setTimeout(() => setJustAdded(false), 1500);
       }}
       disabled={!product.inStock}
-      className="w-full inline-flex items-center justify-center gap-1 rounded-lg bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-medium py-1.5 disabled:opacity-40"
+      className="w-full inline-flex items-center justify-center gap-1 rounded-lg bg-brand text-white text-xs font-medium py-1.5 disabled:opacity-40"
     >
       {justAdded ? <Check size={12} /> : <ShoppingBag size={12} />}
       {justAdded ? "Added" : "Add"}
@@ -55,7 +55,7 @@ export function ComparisonTable({ products }: { products: ProductFull[] }) {
             </div>
             <div className="p-3 flex flex-col gap-1.5 flex-1 text-sm">
               <p className="font-medium leading-snug line-clamp-2">{p.name}</p>
-              <p className="font-semibold text-emerald-700 dark:text-emerald-400">
+              <p className="font-semibold text-brand dark:text-brand-soft">
                 {formatLKR(p.price.amount)}
               </p>
               <p className="text-xs text-zinc-500">

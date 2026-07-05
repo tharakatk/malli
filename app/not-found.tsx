@@ -10,7 +10,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 font-medium px-5 py-2.5"
+        className="rounded-xl bg-brand text-white font-medium px-5 py-2.5"
       >
         Chat with Malli
       </Link>

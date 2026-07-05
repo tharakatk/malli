@@ -27,7 +27,7 @@ export function LanguageToggle() {
           onClick={() => setLocale(o.value)}
           className={`rounded-full px-2.5 py-1 transition-colors ${
             locale === o.value
-              ? "bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 font-medium"
+              ? "bg-brand text-white font-medium"
               : "text-zinc-500"
           }`}
         >

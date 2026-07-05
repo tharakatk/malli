@@ -145,7 +145,7 @@ export function TryOnSheet() {
         <header className="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
           <div>
             <h2 className="font-semibold flex items-center gap-1.5">
-              <Sparkles size={16} className="text-violet-500" /> Virtual Try-On
+              <Sparkles size={16} className="text-brand dark:text-brand-soft" /> Virtual Try-On
             </h2>
             <p className="text-xs text-zinc-500 truncate max-w-60">
               {product.name}
@@ -172,7 +172,7 @@ export function TryOnSheet() {
 
               <button
                 onClick={() => fileRef.current?.click()}
-                className="w-full rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 font-medium py-3 inline-flex items-center justify-center gap-2"
+                className="w-full rounded-xl bg-brand text-white font-medium py-3 inline-flex items-center justify-center gap-2"
               >
                 <Upload size={16} /> Upload a photo
               </button>
@@ -235,7 +235,7 @@ export function TryOnSheet() {
 
           {status === "generating" && (
             <div className="py-10 text-center space-y-3">
-              <div className="mx-auto w-12 h-12 rounded-full border-4 border-violet-200 border-t-violet-500 animate-spin" />
+              <div className="mx-auto w-12 h-12 rounded-full border-4 border-brand/20 border-t-brand animate-spin" />
               <p className="text-sm text-zinc-500">
                 Fitting it on you… ✨ (10–20 seconds)
               </p>
@@ -270,7 +270,7 @@ export function TryOnSheet() {
                     setJustAdded(true);
                     setTimeout(() => setJustAdded(false), 1500);
                   }}
-                  className="flex-1 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 font-medium py-2.5 text-sm inline-flex items-center justify-center gap-1.5"
+                  className="flex-1 rounded-xl bg-brand text-white font-medium py-2.5 text-sm inline-flex items-center justify-center gap-1.5"
                 >
                   {justAdded ? <Check size={15} /> : <ShoppingBag size={15} />}
                   {justAdded

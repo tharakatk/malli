@@ -55,14 +55,14 @@ export function ProductCard({
         <p className="text-sm font-medium leading-snug line-clamp-2">
           {product.name}
         </p>
-        <p className="text-sm font-semibold text-emerald-700 dark:text-emerald-400">
+        <p className="text-sm font-semibold text-brand dark:text-brand-soft">
           {formatLKR(product.price.amount)}
         </p>
         <div className="mt-auto pt-2 flex gap-1.5">
           <button
             onClick={handleAdd}
             disabled={!product.inStock}
-            className="flex-1 inline-flex items-center justify-center gap-1 rounded-lg bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-medium py-1.5 disabled:opacity-40 transition-transform active:scale-95"
+            className="flex-1 inline-flex items-center justify-center gap-1 rounded-lg bg-brand text-white text-xs font-medium py-1.5 disabled:opacity-40 transition-transform active:scale-95"
           >
             {justAdded ? <Check size={13} /> : <ShoppingBag size={13} />}
             {justAdded ? "Added" : "Add"}

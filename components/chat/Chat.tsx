@@ -168,7 +168,9 @@ export function Chat() {
     <div className="flex flex-col h-dvh max-w-3xl w-full mx-auto">
       <header className="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
         <div>
-          <h1 className="font-semibold">Malli මල්ලි</h1>
+          <h1 className="font-bold text-brand dark:text-brand-soft">
+            malli <span className="text-accent">මල්ලි</span>
+          </h1>
           <p className="text-xs text-zinc-500">{str.tagline}</p>
         </div>
         <div className="flex items-center gap-2">
@@ -198,7 +200,9 @@ export function Chat() {
                 🛍️
               </motion.p>
               <h2 className="text-2xl font-semibold">{str.heroTitle}</h2>
-              <p className="text-sm text-zinc-500">{heroGreeting(str)}</p>
+              {/* the Kapruka smile */}
+              <div className="mx-auto w-10 h-3 border-b-4 border-accent rounded-b-full" />
+              <p className="text-sm text-zinc-500 pt-1">{heroGreeting(str)}</p>
               <p className="text-sm text-zinc-400">{str.heroSub}</p>
             </div>
             {occasion && (
@@ -253,7 +257,7 @@ export function Chat() {
                     key={i}
                     className={
                       m.role === "user"
-                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 py-2 whitespace-pre-wrap leading-relaxed"
+                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-brand text-white px-4 py-2 whitespace-pre-wrap leading-relaxed"
                         : "mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap leading-relaxed"
                     }
                   >
@@ -296,12 +300,12 @@ export function Chat() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder={str.placeholder}
-          className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-zinc-500"
+          className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-brand-soft"
         />
         <button
           type="submit"
           disabled={busy || !input.trim()}
-          className="rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 px-4 disabled:opacity-40"
+          className="rounded-xl bg-brand text-white px-4 disabled:opacity-40"
           aria-label="Send"
         >
           <SendHorizonal size={18} />
