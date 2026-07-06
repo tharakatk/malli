@@ -53,6 +53,7 @@ export const STRINGS: Record<Locale, Strings> = {
     placeholder: "What are you looking for?",
     starters: [
       "I need wireless headphones under Rs. 15,000 🎧",
+      "✨ Show me sarees — I want to try one on virtually",
       "Birthday gift for my mother under Rs. 5,000 🎁",
       "What can you deliver to Kandy by this weekend?",
       "Track my order VPAY827982BA 📦",
@@ -91,6 +92,7 @@ export const STRINGS: Record<Locale, Strings> = {
     placeholder: "මොකද්ද ඕනේ?",
     starters: [
       "මට headphones එකක් ඕනේ — රු. 15,000ට අඩුවෙන් 🎧",
+      "✨ සාරි පෙන්නන්න — මට virtually ඇඳලා බලන්න ඕනේ",
       "අම්මට උපන්දින තෑග්ගක් — රු. 5,000ට අඩුවෙන් 🎁",
       "මේ සති අන්තය වෙද්දී නුවරට ගෙනත් දෙන්න පුළුවන් මොනවද?",
       "මගේ ඇණවුම track කරන්න VPAY827982BA 📦",
@@ -129,6 +131,7 @@ export const STRINGS: Record<Locale, Strings> = {
     placeholder: "Mokadda one?",
     starters: [
       "Mata headphones ekak one — Rs. 15,000ta adu 🎧",
+      "✨ Saree pennanna — mata virtually andala balanna one",
       "Ammata birthday gift ekak — Rs. 5,000ta adu 🎁",
       "Machan, weekend eka weddi Kandy walata mokadda ewanna puluwan?",
       "Mage order eka track karanna VPAY827982BA 📦",

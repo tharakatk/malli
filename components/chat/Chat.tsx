@@ -226,18 +226,26 @@ export function Chat() {
               </button>
             )}
             <div className="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
-              {str.starters.map((s, i) => (
-                <motion.button
-                  key={s}
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.15 + i * 0.07 }}
-                  onClick={() => send(s)}
-                  className="text-sm rounded-full border border-zinc-300 dark:border-zinc-700 px-4 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
-                >
-                  {s}
-                </motion.button>
-              ))}
+              {str.starters.map((s, i) => {
+                // "✨"-prefixed chips are signature features — brand highlight
+                const highlight = s.startsWith("✨");
+                return (
+                  <motion.button
+                    key={s}
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.15 + i * 0.07 }}
+                    onClick={() => send(s)}
+                    className={
+                      highlight
+                        ? "text-sm rounded-full border-2 border-brand bg-brand/5 dark:bg-brand/20 text-brand dark:text-brand-soft font-medium px-4 py-2 hover:bg-brand/10 dark:hover:bg-brand/30 transition-colors shadow-[0_0_12px_rgba(249,219,9,0.25)]"
+                        : "text-sm rounded-full border border-zinc-300 dark:border-zinc-700 px-4 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+                    }
+                  >
+                    {s}
+                  </motion.button>
+                );
+              })}
             </div>
           </motion.div>
         )}
