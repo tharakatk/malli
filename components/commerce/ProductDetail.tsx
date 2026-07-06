@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { Check, ShoppingBag, ExternalLink } from "lucide-react";
+import { Check, ShoppingBag, ExternalLink, Sparkles } from "lucide-react";
 import { useCartStore, formatLKR } from "@/lib/cart/store";
+import { useTryOnStore } from "@/lib/tryon/store";
+import { isWearable } from "@/lib/tryon/wearable";
 import type { ProductFull } from "@/lib/kapruka/types";
 
 export function ProductDetail({ product }: { product: ProductFull }) {
@@ -88,6 +90,22 @@ export function ProductDetail({ product }: { product: ProductFull }) {
             {justAdded ? <Check size={15} /> : <ShoppingBag size={15} />}
             {justAdded ? "Added to cart" : "Add to cart"}
           </button>
+          {(product.images[0] ?? product.imageUrl) &&
+            isWearable(`${product.name} ${product.categoryName}`) && (
+              <button
+                onClick={() =>
+                  useTryOnStore.getState().openFor({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price.amount,
+                    imageUrl: (product.images[0] ?? product.imageUrl)!,
+                  })
+                }
+                className="inline-flex items-center gap-1 rounded-xl border-2 border-brand text-brand dark:text-brand-soft text-sm font-medium px-3"
+              >
+                <Sparkles size={14} className="text-accent" /> Try on
+              </button>
+            )}
           <a
             href={product.url}
             target="_blank"

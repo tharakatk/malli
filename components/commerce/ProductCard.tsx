@@ -1,8 +1,10 @@
 "use client";
 
-import { ShoppingBag, Check } from "lucide-react";
+import { ShoppingBag, Check, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { useCartStore, formatLKR } from "@/lib/cart/store";
+import { useTryOnStore } from "@/lib/tryon/store";
+import { isWearable } from "@/lib/tryon/wearable";
 import type { ProductLite } from "@/lib/kapruka/types";
 
 export function ProductCard({
@@ -50,6 +52,22 @@ export function ProductCard({
             Out of stock
           </span>
         )}
+        {product.imageUrl &&
+          isWearable(`${product.name} ${product.categoryName}`) && (
+            <button
+              onClick={() =>
+                useTryOnStore.getState().openFor({
+                  id: product.id,
+                  name: product.name,
+                  price: product.price.amount,
+                  imageUrl: product.imageUrl!,
+                })
+              }
+              className="absolute bottom-2 right-2 inline-flex items-center gap-1 text-[10px] font-semibold bg-white/95 dark:bg-zinc-900/95 text-brand dark:text-brand-soft rounded-full px-2 py-1 shadow-md ring-1 ring-brand/25"
+            >
+              <Sparkles size={10} className="text-accent" /> Try on
+            </button>
+          )}
       </div>
       <div className="p-3 flex flex-col gap-1 flex-1">
         <p className="text-sm font-medium leading-snug line-clamp-2">
