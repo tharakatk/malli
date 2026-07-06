@@ -165,7 +165,7 @@ export function Chat() {
   }
 
   return (
-    <div className="flex flex-col h-dvh max-w-3xl w-full mx-auto">
+    <div className="flex flex-col h-dvh w-full max-w-3xl lg:max-w-5xl xl:max-w-7xl mx-auto">
       <header className="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
         <div>
           <h1 className="font-bold text-brand dark:text-brand-soft">
@@ -182,7 +182,7 @@ export function Chat() {
       <main
         ref={mainRef}
         onScroll={onScroll}
-        className="flex-1 overflow-y-auto px-4 py-6 space-y-4"
+        className="flex-1 overflow-y-auto px-4 lg:px-8 py-6 space-y-4"
       >
         {messages.length === 0 && (
           <motion.div
@@ -225,7 +225,7 @@ export function Chat() {
                   : `${occasion.daysAway}d`}
               </button>
             )}
-            <div className="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
+            <div className="flex flex-wrap justify-center gap-2 max-w-md lg:max-w-2xl mx-auto">
               {str.starters.map((s, i) => {
                 // "✨"-prefixed chips are signature features — brand highlight
                 const highlight = s.startsWith("✨");
@@ -265,8 +265,8 @@ export function Chat() {
                     key={i}
                     className={
                       m.role === "user"
-                        ? "ml-auto w-fit max-w-[80%] rounded-2xl rounded-br-md bg-brand text-white px-4 py-2 whitespace-pre-wrap leading-relaxed"
-                        : "mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap leading-relaxed"
+                        ? "ml-auto w-fit max-w-[80%] lg:max-w-xl rounded-2xl rounded-br-md bg-brand text-white px-4 py-2 whitespace-pre-wrap leading-relaxed"
+                        : "mr-auto w-fit max-w-[85%] lg:max-w-2xl rounded-2xl rounded-bl-md bg-zinc-100 dark:bg-zinc-800 px-4 py-2 whitespace-pre-wrap leading-relaxed"
                     }
                   >
                     {part.text}
@@ -302,22 +302,24 @@ export function Chat() {
 
       <form
         onSubmit={submit}
-        className="p-4 pb-[max(1rem,env(safe-area-inset-bottom))] border-t border-zinc-200 dark:border-zinc-800 flex gap-2"
+        className="p-4 pb-[max(1rem,env(safe-area-inset-bottom))] border-t border-zinc-200 dark:border-zinc-800"
       >
-        <input
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          placeholder={str.placeholder}
-          className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-brand-soft"
-        />
-        <button
-          type="submit"
-          disabled={busy || !input.trim()}
-          className="rounded-xl bg-brand text-white px-4 disabled:opacity-40"
-          aria-label="Send"
-        >
-          <SendHorizonal size={18} />
-        </button>
+        <div className="flex gap-2 w-full max-w-3xl mx-auto">
+          <input
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            placeholder={str.placeholder}
+            className="flex-1 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2.5 outline-none focus:border-brand-soft"
+          />
+          <button
+            type="submit"
+            disabled={busy || !input.trim()}
+            className="rounded-xl bg-brand text-white px-4 disabled:opacity-40"
+            aria-label="Send"
+          >
+            <SendHorizonal size={18} />
+          </button>
+        </div>
       </form>
 
       <CartPanel onCheckout={() => send("I'd like to check out my cart")} />

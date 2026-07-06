@@ -13,7 +13,7 @@ export function ProductCarousel({
 }) {
   if (products.length === 0) return null;
   return (
-    <div className="-mx-4 px-4 flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2 scrollbar-thin">
+    <div className="-mx-4 px-4 lg:-mx-8 lg:px-8 flex gap-3 lg:gap-4 overflow-x-auto snap-x snap-mandatory pb-2 scrollbar-thin">
       {products.map((p, i) => (
         <motion.div
           key={p.id}

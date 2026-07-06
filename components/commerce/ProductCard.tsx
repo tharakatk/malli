@@ -30,7 +30,7 @@ export function ProductCard({
   }
 
   return (
-    <div className="w-44 sm:w-52 shrink-0 snap-start rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden flex flex-col">
+    <div className="w-44 sm:w-52 lg:w-60 xl:w-64 shrink-0 snap-start rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden flex flex-col">
       <div className="aspect-square bg-zinc-100 dark:bg-zinc-800 relative">
         {product.imageUrl ? (
           // Product images span many CDN hosts — plain img avoids

@@ -26,36 +26,38 @@ export function ProductDetail({ product }: { product: ProductFull }) {
   }
 
   return (
-    <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden max-w-md">
-      {image && (
-        <div className="aspect-[4/3] bg-zinc-100 dark:bg-zinc-800 relative">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={image}
-            alt={product.name}
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-        </div>
-      )}
-      {product.images.length > 1 && (
-        <div className="flex gap-1.5 p-2">
-          {product.images.slice(0, 5).map((img, i) => (
-            <button
-              key={img}
-              onClick={() => setImageIdx(i)}
-              className={`w-12 h-12 rounded-lg overflow-hidden border-2 ${
-                i === imageIdx
-                  ? "border-zinc-900 dark:border-zinc-100"
-                  : "border-transparent opacity-60"
-              }`}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img} alt="" className="w-full h-full object-cover" />
-            </button>
-          ))}
-        </div>
-      )}
-      <div className="p-4 space-y-2">
+    <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden max-w-md lg:max-w-2xl lg:grid lg:grid-cols-2">
+      <div>
+        {image && (
+          <div className="aspect-[4/3] lg:aspect-square bg-zinc-100 dark:bg-zinc-800 relative">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={image}
+              alt={product.name}
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+          </div>
+        )}
+        {product.images.length > 1 && (
+          <div className="flex gap-1.5 p-2">
+            {product.images.slice(0, 5).map((img, i) => (
+              <button
+                key={img}
+                onClick={() => setImageIdx(i)}
+                className={`w-12 h-12 rounded-lg overflow-hidden border-2 ${
+                  i === imageIdx
+                    ? "border-zinc-900 dark:border-zinc-100"
+                    : "border-transparent opacity-60"
+                }`}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={img} alt="" className="w-full h-full object-cover" />
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+      <div className="p-4 space-y-2 lg:flex lg:flex-col lg:justify-center">
         <h3 className="font-semibold leading-snug">{product.name}</h3>
         <p className="text-lg font-bold text-brand dark:text-brand-soft">
           {formatLKR(product.price.amount)}

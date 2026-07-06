@@ -32,10 +32,10 @@ function AddButton({ product }: { product: ProductFull }) {
 
 export function ComparisonTable({ products }: { products: ProductFull[] }) {
   return (
-    <div className="-mx-4 px-4 overflow-x-auto">
+    <div className="-mx-4 px-4 lg:-mx-8 lg:px-8 overflow-x-auto">
       <div
-        className="grid gap-2 min-w-fit"
-        style={{ gridTemplateColumns: `repeat(${products.length}, minmax(10rem, 14rem))` }}
+        className="grid gap-2 lg:gap-3 min-w-fit"
+        style={{ gridTemplateColumns: `repeat(${products.length}, minmax(10rem, 16rem))` }}
       >
         {products.map((p) => (
           <div

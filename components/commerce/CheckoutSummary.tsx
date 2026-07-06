@@ -31,7 +31,7 @@ export function CheckoutSummary({
   const grandTotal = itemsTotal + (summary.deliveryFee ?? 0);
 
   return (
-    <div className="rounded-2xl border-2 border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 p-4 max-w-md space-y-3">
+    <div className="rounded-2xl border-2 border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 p-4 max-w-md lg:max-w-lg space-y-3">
       <h3 className="font-semibold">Order summary</h3>
 
       <ul className="space-y-1.5">
